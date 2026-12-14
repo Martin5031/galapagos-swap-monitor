@@ -53,6 +53,24 @@
       "type": "site",
       "title": "Tracker benchmark added",
       "detail": "The tracker compares disbursements with an estimated benchmark (US$12.05m a year from September 2023), clearly labelled as an estimate because no official schedule is published."
+    },
+    {
+      "date": "2026-12-14",
+      "type": "site",
+      "title": "Added 'Why PFM' page",
+      "detail": "New page explaining how the project applies public financial management: debt management, fiscal transparency, fund governance, budget execution, policy evaluation and financial literacy."
+    },
+    {
+      "date": "2026-12-14",
+      "type": "site",
+      "title": "Monthly automatic market-data update",
+      "detail": "The Overview chart now uses spreads refreshed automatically on the 1st of each month. The event study's data and results are frozen and do not change."
+    },
+    {
+      "date": "2026-12-14",
+      "type": "site",
+      "title": "About page: LinkedIn and résumé added",
+      "detail": "Added LinkedIn profile and a downloadable résumé (PDF)."
     }
   ]
 }

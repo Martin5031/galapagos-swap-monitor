@@ -52,6 +52,15 @@ It copies the sourced Galápagos deal terms, Life Fund records, sources, spreads
 event-study results into `data/`, fills the Ecuador record in `data/swaps.json`, and
 rebuilds the CSVs. Edit the research datasets, not the files in `data/`, then rerun.
 
+## Automatic monthly update
+
+`.github/workflows/monthly-update.yml` runs `scripts/update_market_data.py` at 12:00 UTC on the
+1st of each month. It refreshes `data/spreads_latest.json` (the Overview chart only), adds a line
+to the changelog, and commits. The event study's inputs (`data/spreads.json`) and results
+(`data/results/`) are frozen and never change automatically. Galápagos Life Fund figures are
+not automated: each new report needs a person to read it and cite the page.
+Run it by hand any time from the repository's **Actions** tab → *Monthly market-data update* → *Run workflow*.
+
 ## How to add a sourced figure by hand (other swaps)
 
 Every fact in `data/swaps.json` is a "fact object":

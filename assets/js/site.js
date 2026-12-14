@@ -30,6 +30,7 @@ const NAV = [
   { href: "methodology.html", label: "Methodology", page: "methodology" },
   { href: "data.html", label: "Data", page: "data" },
   { href: "changelog.html", label: "Changelog", page: "changelog" },
+  { href: "public-finance.html", label: "Why PFM", page: "pfm" },
   { href: "about.html", label: "About", page: "about" },
 ];
 
@@ -260,7 +261,7 @@ const pages = {
     const figEl = document.getElementById("fig-overview");
     try {
       const [spreads, es, tracker, terms, sources] = await Promise.all([
-        loadJSON("data/spreads.json"),
+        loadJSON("data/spreads_latest.json").catch(() => loadJSON("data/spreads.json")),
         loadJSON("data/results/event_study.json"),
         loadJSON("data/tracker.json"),
         loadJSON("data/galapagos_deal_terms.json"),
@@ -281,10 +282,10 @@ const pages = {
 
       makeFigure(figEl, {
         number: 1,
-        title: "Ecuador's sovereign spread versus the emerging-market average, 2021–2024",
-        subtitle: "Daily J.P. Morgan EMBIG spread, basis points over U.S. Treasuries. Dashed line: the swap's tender offer launch, 26 April 2023.",
+        title: `Ecuador's sovereign spread versus the emerging-market average, ${spreads.dates[0].slice(0, 4)}–${spreads.dates[spreads.dates.length - 1].slice(0, 4)}`,
+        subtitle: `Daily J.P. Morgan EMBIG spread, basis points over U.S. Treasuries. Dashed line: the swap's tender offer launch, 26 April 2023.${spreads.meta.updated ? ` Updated automatically each month; data through ${spreads.meta.last}. J.P. Morgan revised its index method in September 2026.` : ""}`,
         source: SPREAD_SOURCE(spreads.meta),
-        asOf: spreads.meta.as_of,
+        asOf: spreads.meta.updated || spreads.meta.as_of,
         chart: {
           type: "line",
           data: { labels: spreads.dates, datasets: [
