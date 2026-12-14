@@ -1,0 +1,55 @@
+{
+  "about": "Places checked each month for new reports. last_known is the newest item already in the dataset (source id in brackets), so anything after it is new. Update last_known in the same pull request that adds a source.",
+  "updated": "2026-12-14",
+  "sources": [
+    {
+      "name": "Galápagos Life Fund: news and reports",
+      "url": "https://galapagoslifefund.org.ec/",
+      "look_for": "Annual impact reports (published Aug 2024 and Dec 2025 so far), grant awards, anniversary posts, audited financial statements",
+      "feeds": ["tracker", "deal terms"],
+      "last_known": "2026-05-22 third-anniversary post [S09]; Dec 2025 annual impact report [S07]"
+    },
+    {
+      "name": "Ecuador Ministry of Economy and Finance, Investor Relations",
+      "url": "https://ire.finanzas.gob.ec/",
+      "look_for": "Statements or presentations on the Galápagos conversion, public debt bulletins showing the GPS Blue loan",
+      "feeds": ["deal terms"],
+      "last_known": "2023-05-16 Debt for Nature statement [S01]"
+    },
+    {
+      "name": "IMF: Ecuador country page",
+      "url": "https://www.imf.org/en/Countries/ECU",
+      "look_for": "Extended Fund Facility reviews and Article IV reports that discuss the debt-for-nature conversion or its debt-stock treatment",
+      "feeds": ["deal terms", "context"],
+      "last_known": "none in dataset yet (open gap)"
+    },
+    {
+      "name": "U.S. International Development Finance Corporation (DFC): press releases",
+      "url": "https://www.dfc.gov/media/press-releases",
+      "look_for": "Galápagos or Ecuador debt conversion updates; new debt-for-nature deals it insures",
+      "feeds": ["deal terms", "context"],
+      "last_known": "2023-05-09 financial close release [S02]"
+    },
+    {
+      "name": "Inter-American Development Bank: news",
+      "url": "https://www.iadb.org/en/news",
+      "look_for": "Galápagos guarantee updates and the fact sheet with buyback prices (document EZIDB0000577-1059354427-37)",
+      "feeds": ["deal terms"],
+      "last_known": "2023-05 completion release [S03]"
+    },
+    {
+      "name": "Pew Bertarelli Ocean Legacy",
+      "url": "https://www.pew-bertarelli-ocean-legacy.org/",
+      "look_for": "New or revised Galápagos financing briefs, especially a table of the annual conservation payment schedule",
+      "feeds": ["deal terms", "tracker"],
+      "last_known": "Feb 2025 brief, galapagos_brief_v7 [S10]"
+    },
+    {
+      "name": "News search: debt-for-nature swaps",
+      "url": "https://www.google.com/search?q=%22debt-for-nature%22+swap",
+      "look_for": "Announcements of new swaps or of problems in existing ones (Ecuador, Belize, Barbados, Gabon, El Salvador and others), as leads to primary documents only",
+      "feeds": ["context"],
+      "last_known": "not tracked"
+    }
+  ]
+}

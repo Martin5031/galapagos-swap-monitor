@@ -1,0 +1,19 @@
+record_id,flow_type,item,amount_usd,period_start,as_of_date,source_id,source_location,source_quote,status,notes
+F01,received_operational,Funds made available for conservation activities,4400000,2023-05,2024-05-31,S06,p.26,approximately US$ 4.4 million in funding to be made available for conservation activities,reported,Approximate.
+F02,received_endowment,Endowment capitalisation received,13200000,2023-05,2024-05-31,S06,p.26,an additional approximately US$13.2 million to capitalize the endowment,reported,Approximate.
+F03,endowment_value,Endowment market value at full investment,9970568,,2024-02-12,S06,"p.27, Fig. 3",$9.970.568 (12 February 2024),reported,
+F04,endowment_value,Endowment market value,13568579,,2024-05-31,S06,"p.27, Fig. 3",$13.568.579 (31 May 2024),reported,
+F05,disbursed_grants,Grants disbursed in first reporting period,0,2023-05,2024-05-31,S06,p.18,"During this Reporting Period, the GLF has not issued any calls for proposals",inferred,Zero is our inference from 'no calls issued'; report gives no disbursement figure.
+F06,received_operational,Cumulative contributions to operational account (incl. interest),13546279.17,2023-05,2025-05-31,S07,p.45,"USD 13,546,279.17",reported,"Includes USD 388,279.17 interest."
+F07,received_endowment,Cumulative contributions to endowment,21933000,2023-05,2025-05-31,S07,p.43 (text),"approximately US$21,933,000 million [sic]",conflicting,"Fig. 3 on same page shows $12,061,125. Text unit typo ('million'). Ask GLF which is right."
+F08,endowment_value,"Endowment value, net of expenses",23641501,,2025-05-31,S07,p.43,"USD 23,641,501 (net of expenses)",reported,"Report states cumulative net return 7.47% / USD 1,637,470, which does not reconcile exactly with F07."
+F09,available_balance,Operational account available balance,4458170.21,,2025-05-31,S07,p.45,"USD 4,458,170.21",reported,
+F10,committed,"Government control & surveillance project, 3-year total",18000000,2025,2025-05-31,S07,p.23,Total amount for 3 years: USD 18 million,reported,Partners: Navy and Galápagos National Park Directorate.
+F11,committed,"Government project, Year 1 approved",6000000,2025,2025-05-31,S07,p.27,Amount approved for Year 1: USD 6 million,reported,"Co-funding USD 1,639,053 (Navy 984,231; GNPD 654,822)."
+F12,disbursed_government,Disbursed to government project,2400000,2025,2025-05-31,S07,p.27; p.45,"To date, the GLF has disbursed USD 2,400,000 of the total project cost",reported,'To date' assumed = 31 May 2025 (report's financial as-of date).
+F13,committed,"Small grants approved (10, environmental education)",784000,2025-05,2025-05-31,S07,p.31; p.45,"USD 784,000 granted for small grants, to be disbursed in the coming months",reported,"Grant listing sums to ~784,858 but lists one grant twice. Not yet disbursed at as-of date."
+F14,committed,Medium and large grants awarded (8),3000000,2025-09,2025-09-12,S08,body,a total of 8 grants amounting to $3 million,reported,"Post says board met 'Tuesday, September 16' but is dated Sept 12; date discrepancy."
+F15,committed,Total 2025 community grant allocation,3800000,2025,2025-09-12,S08,body,$3.8 million,reported,Small + medium + large grants.
+F16,committed,"Government project, 2026-2027 phase",10800000,2026,2026-05-22,S09,body,approximately USD 10.8 million,reported,
+F17,committed,Total committed since inception,14000000,2023-05,2026-05-22,S09,title/body,More Than USD 14 Million Committed,reported,Floor ('more than'). No cumulative disbursement figure given.
+F18,pipeline,"Second call shortlist, potential funding",4000000,2026,2026-05-22,S09,body,more than USD 4 million in potential funding,reported,Not yet committed.

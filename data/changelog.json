@@ -71,6 +71,12 @@
       "type": "site",
       "title": "About page: LinkedIn and résumé added",
       "detail": "Added LinkedIn profile and a downloadable résumé (PDF)."
+    },
+    {
+      "date": "2026-12-14",
+      "type": "site",
+      "title": "Research data and monthly report check added to the repository",
+      "detail": "The sourced Galápagos dataset, the frozen spread data and the event-study scripts are now in the repository's research/ folder, so every figure can be traced to a script and a source. New Galápagos Life Fund, Ministry of Finance and IMF reports are checked monthly; any update is proposed for the author's review before it goes live."
     }
   ]
 }
