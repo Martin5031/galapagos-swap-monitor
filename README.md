@@ -45,12 +45,16 @@ data/dictionary.json Field definitions (rendered on data.html)
 The site's numbers are built from the project's research datasets by one script:
 
 ```bash
-python3 scripts/build_site_data.py ../galapagos-swap-dataset ../galapagos-spreads
+python3 scripts/build_site_data.py research/galapagos-swap-dataset research/galapagos-spreads
 ```
 
 It copies the sourced Galápagos deal terms, Life Fund records, sources, spreads and
 event-study results into `data/`, fills the Ecuador record in `data/swaps.json`, and
-rebuilds the CSVs. Edit the research datasets, not the files in `data/`, then rerun.
+rebuilds the CSVs. Edit the research datasets in `research/`, not the files in `data/`, then rerun.
+
+New reports (Galápagos Life Fund, Ministry of Finance, IMF) are checked once a month following
+[`research/REPORT_CHECK.md`](research/REPORT_CHECK.md). Any update arrives as a pull request
+and goes live only when the author merges it.
 
 ## Automatic monthly update
 

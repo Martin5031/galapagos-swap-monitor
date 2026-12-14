@@ -1,0 +1,31 @@
+series,country,role,source,window,days_listed,days_with_value,share_with_value,first,last,daily_free_source
+ECU,Ecuador,treated,BCRP PD43666XD,full_2021_2024,1043,1043,1.0,2021-01-01,2024-12-31,yes
+ECU,Ecuador,treated,BCRP PD43666XD,plan_period_2022-03_2024-12,741,741,1.0,2022-03-01,2024-12-31,yes
+COL,Colombia,donor,BCRP PD43669XD,full_2021_2024,1043,1043,1.0,2021-01-01,2024-12-31,yes
+COL,Colombia,donor,BCRP PD43669XD,plan_period_2022-03_2024-12,741,741,1.0,2022-03-01,2024-12-31,yes
+EMBIG_EM,EMBIG emerging-markets composite,benchmark,BCRP PD43670XD,full_2021_2024,1043,1043,1.0,2021-01-01,2024-12-31,yes
+EMBIG_EM,EMBIG emerging-markets composite,benchmark,BCRP PD43670XD,plan_period_2022-03_2024-12,741,741,1.0,2022-03-01,2024-12-31,yes
+EMBIG_LATAM,EMBIG Latin America composite,benchmark,BCRP PD43662XD,full_2021_2024,1043,1043,1.0,2021-01-01,2024-12-31,yes
+EMBIG_LATAM,EMBIG Latin America composite,benchmark,BCRP PD43662XD,plan_period_2022-03_2024-12,741,741,1.0,2022-03-01,2024-12-31,yes
+PER,Peru,not_in_pool,BCRP PD43663XD,full_2021_2024,1043,1043,1.0,2021-01-01,2024-12-31,yes
+PER,Peru,not_in_pool,BCRP PD43663XD,plan_period_2022-03_2024-12,741,741,1.0,2022-03-01,2024-12-31,yes
+BRA,Brazil,not_in_pool,BCRP PD43665XD,full_2021_2024,1043,1043,1.0,2021-01-01,2024-12-31,yes
+BRA,Brazil,not_in_pool,BCRP PD43665XD,plan_period_2022-03_2024-12,741,741,1.0,2022-03-01,2024-12-31,yes
+CHL,Chile,not_in_pool,BCRP PD43671XD,full_2021_2024,1043,1043,1.0,2021-01-01,2024-12-31,yes
+CHL,Chile,not_in_pool,BCRP PD43671XD,plan_period_2022-03_2024-12,741,741,1.0,2022-03-01,2024-12-31,yes
+MEX,Mexico,not_in_pool,BCRP PD43667XD,full_2021_2024,1043,1043,1.0,2021-01-01,2024-12-31,yes
+MEX,Mexico,not_in_pool,BCRP PD43667XD,plan_period_2022-03_2024-12,741,741,1.0,2022-03-01,2024-12-31,yes
+ARG,Argentina,excluded,BCRP PD43664XD,full_2021_2024,1043,1043,1.0,2021-01-01,2024-12-31,yes
+ARG,Argentina,excluded,BCRP PD43664XD,plan_period_2022-03_2024-12,741,741,1.0,2022-03-01,2024-12-31,yes
+brent_usd_bbl,,control,FRED DCOILBRENTEU,full_2021_2024,1042,1010,0.9693,2021-01-04,2024-12-31,yes
+brent_usd_bbl,,control,FRED DCOILBRENTEU,plan_period_2022-03_2024-12,741,716,0.9663,2022-03-01,2024-12-31,yes
+ust10_pct,,control,FRED DGS10,full_2021_2024,1042,1000,0.9597,2021-01-04,2024-12-31,yes
+ust10_pct,,control,FRED DGS10,plan_period_2022-03_2024-12,741,710,0.9582,2022-03-01,2024-12-31,yes
+vix,,control,FRED VIXCLS,full_2021_2024,1042,1024,0.9827,2021-01-04,2024-12-31,yes
+vix,,control,FRED VIXCLS,plan_period_2022-03_2024-12,741,733,0.9892,2022-03-01,2024-12-31,yes
+PAN,Panama,donor,none found,,0,0,0,,,no
+BOL,Bolivia,donor,none found,,0,0,0,,,no
+AGO,Angola,donor,none found,,0,0,0,,,no
+NGA,Nigeria,donor,none found,,0,0,0,,,no
+EGY,Egypt,donor,none found,,0,0,0,,,no
+PAK,Pakistan,donor,none found,,0,0,0,,,no

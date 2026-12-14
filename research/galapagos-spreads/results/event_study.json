@@ -1,0 +1,213 @@
+{
+ "meta": {
+  "as_of": "2026-12-14",
+  "plan_version": "1.1",
+  "event_day0": "2023-04-26",
+  "event_day0_label": "Credit Suisse tender offer launched",
+  "unit": "basis points (bp); negative = spread fell = cheaper borrowing",
+  "sources": [
+   {
+    "name": "Banco Central de Reserva del Perú, daily EMBIG spreads (JPMorgan), series PD43666XD (Ecuador), PD43670XD (EM composite)",
+    "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/diarias/tasas-de-interes-embig-variacion-en-pbs",
+    "downloaded": "2026-12-14"
+   },
+   {
+    "name": "FRED: DCOILBRENTEU, DGS10, VIXCLS",
+    "url": "https://fred.stlouisfed.org/",
+    "downloaded": "2026-12-14"
+   }
+  ],
+  "method": "Event study. Model fitted on 120 trading days (18 Oct 2022 to 11 Apr 2023): daily change in Ecuador's spread on changes in the EMBIG EM composite, log Brent price and 10-year US Treasury yield. Abnormal change = actual minus predicted. Inference by placebo windows (1 Mar 2022 to 11 Apr 2023) and parametric SE."
+ },
+ "minimum_detectable_effect_bp": {
+  "H1": 167.2,
+  "H2": 260.2,
+  "computed": "2026-12-14T06:53:26+00:00"
+ },
+ "results": [
+  {
+   "id": "pretrend",
+   "label": "Pre-trend (leak test), days -10 to -1",
+   "dates": [
+    "2023-04-12",
+    "2023-04-25"
+   ],
+   "length": 10,
+   "cac_bp": -96.8,
+   "placebo_p": 0.5037,
+   "placebo_ci95_bp": [
+    -364.1,
+    132.5
+   ],
+   "parametric_p": 0.5258,
+   "parametric_ci95_bp": [
+    -396.0,
+    202.3
+   ],
+   "verdict": "No sign of a pre-announcement move; we can't rule out chance."
+  },
+  {
+   "id": "H1",
+   "label": "H1 (primary), days 0 to +2: launch to Ministry confirmation",
+   "dates": [
+    "2023-04-26",
+    "2023-04-28"
+   ],
+   "length": 3,
+   "cac_bp": -155.8,
+   "placebo_p": 0.0686,
+   "placebo_ci95_bp": [
+    -328.5,
+    5.5
+   ],
+   "parametric_p": 0.0625,
+   "parametric_ci95_bp": [
+    -319.6,
+    8.1
+   ],
+   "verdict": "Weak evidence of a fall; we can't rule out chance."
+  },
+  {
+   "id": "H2",
+   "label": "H2 (secondary), days 0 to +9: launch to settlement",
+   "dates": [
+    "2023-04-26",
+    "2023-05-09"
+   ],
+   "length": 10,
+   "cac_bp": -350.5,
+   "placebo_p": 0.0185,
+   "placebo_ci95_bp": [
+    -617.7,
+    -121.1
+   ],
+   "parametric_p": 0.0217,
+   "parametric_ci95_bp": [
+    -649.6,
+    -51.3
+   ],
+   "verdict": "Ecuador's spread fell more than predicted through settlement. Part of this may be the tender bid lifting the bought-back bonds' prices, not lower default risk."
+  }
+ ],
+ "robustness": [
+  {
+   "id": "R1_day0_28Apr",
+   "windows": {
+    "H1": {
+     "cac_bp": -50.3,
+     "placebo_p": 0.4621
+    },
+    "H2": {
+     "cac_bp": -208.7,
+     "placebo_p": 0.0809
+    }
+   }
+  },
+  {
+   "id": "R2a_est60",
+   "windows": {
+    "pretrend": {
+     "cac_bp": -213.2,
+     "placebo_p": 0.3333
+    },
+    "H1": {
+     "cac_bp": -176.9,
+     "placebo_p": 0.0542
+    },
+    "H2": {
+     "cac_bp": -461.4,
+     "placebo_p": 0.0111
+    }
+   }
+  },
+  {
+   "id": "R2b_est250",
+   "windows": {
+    "pretrend": {
+     "cac_bp": -91.5,
+     "placebo_p": 0.5148
+    },
+    "H1": {
+     "cac_bp": -153.8,
+     "placebo_p": 0.0722
+    },
+    "H2": {
+     "cac_bp": -343.3,
+     "placebo_p": 0.0222
+    }
+   }
+  },
+  {
+   "id": "R3_EM_only",
+   "windows": {
+    "pretrend": {
+     "cac_bp": -69.7,
+     "placebo_p": 0.5704
+    },
+    "H1": {
+     "cac_bp": -153.7,
+     "placebo_p": 0.083
+    },
+    "H2": {
+     "cac_bp": -310.0,
+     "placebo_p": 0.0481
+    }
+   }
+  },
+  {
+   "id": "R4_add_VIX",
+   "windows": {
+    "pretrend": {
+     "cac_bp": -93.4,
+     "placebo_p": 0.5296
+    },
+    "H1": {
+     "cac_bp": -140.3,
+     "placebo_p": 0.0939
+    },
+    "H2": {
+     "cac_bp": -346.4,
+     "placebo_p": 0.0148
+    }
+   }
+  },
+  {
+   "id": "R5_excl_Mar2023",
+   "windows": {
+    "pretrend": {
+     "cac_bp": -47.8,
+     "placebo_p": 0.7407
+    },
+    "H1": {
+     "cac_bp": -152.1,
+     "placebo_p": 0.083
+    },
+    "H2": {
+     "cac_bp": -318.8,
+     "placebo_p": 0.0481
+    }
+   }
+  },
+  {
+   "id": "R8_random_2022_dates",
+   "share_p_below_0.05": 0.05,
+   "n_dates": 20
+  }
+ ],
+ "not_run": [
+  {
+   "id": "R6_bond_level",
+   "reason": "No free daily prices for the 2030, 2035 and 2040 bonds"
+  },
+  {
+   "id": "R7_synthetic_control",
+   "reason": "Synthetic control dropped in plan v1.1"
+  }
+ ],
+ "caveats": [
+  "One country, one event: results cannot be generalized to other swaps.",
+  "Ecuador's impeachment crisis was building during the window; the window ends 9 May, before the 16-17 May shock.",
+  "The 3 May 2023 Fed decision falls inside the H2 window; global rates are in the model.",
+  "The tender offer itself lifts the targeted bonds' prices, which are part of Ecuador's EMBI spread."
+ ]
+}

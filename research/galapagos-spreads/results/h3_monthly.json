@@ -1,0 +1,409 @@
+{
+ "meta": {
+  "as_of": "2026-12-14",
+  "plan_version": "1.1",
+  "event_day0": "2023-04-26",
+  "event_day0_label": "Credit Suisse tender offer launched",
+  "unit": "basis points (bp); negative = spread fell = cheaper borrowing",
+  "sources": [
+   {
+    "name": "BCRP daily EMBIG: PD43666XD Ecuador, PD43669XD Colombia, PD43670XD EM composite, PD43662XD Latin America composite",
+    "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/diarias/tasas-de-interes-embig-variacion-en-pbs",
+    "downloaded": "2026-12-14"
+   }
+  ],
+  "method": "Monthly averages of daily EMBIG spreads. Descriptive only: no causal claim (plan v1.1)."
+ },
+ "series": {
+  "ECU": "Ecuador",
+  "COL": "Colombia",
+  "EM": "EMBIG emerging-markets composite",
+  "LATAM": "EMBIG Latin America composite"
+ },
+ "rows": [
+  {
+   "month": "2021-01",
+   "ECU": 1183.6,
+   "COL": 218.0,
+   "EM": 271.6,
+   "LATAM": 332.5,
+   "trading_days": 20
+  },
+  {
+   "month": "2021-02",
+   "ECU": 1213.0,
+   "COL": 216.5,
+   "EM": 264.3,
+   "LATAM": 324.2,
+   "trading_days": 19
+  },
+  {
+   "month": "2021-03",
+   "ECU": 1267.3,
+   "COL": 226.2,
+   "EM": 271.4,
+   "LATAM": 332.8,
+   "trading_days": 23
+  },
+  {
+   "month": "2021-04",
+   "ECU": 913.9,
+   "COL": 223.1,
+   "EM": 264.4,
+   "LATAM": 319.9,
+   "trading_days": 21
+  },
+  {
+   "month": "2021-05",
+   "ECU": 743.7,
+   "COL": 239.1,
+   "EM": 259.5,
+   "LATAM": 314.7,
+   "trading_days": 20
+  },
+  {
+   "month": "2021-06",
+   "ECU": 765.0,
+   "COL": 245.9,
+   "EM": 258.4,
+   "LATAM": 315.4,
+   "trading_days": 22
+  },
+  {
+   "month": "2021-07",
+   "ECU": 785.7,
+   "COL": 270.0,
+   "EM": 271.3,
+   "LATAM": 329.6,
+   "trading_days": 21
+  },
+  {
+   "month": "2021-08",
+   "ECU": 799.5,
+   "COL": 279.6,
+   "EM": 268.7,
+   "LATAM": 331.9,
+   "trading_days": 22
+  },
+  {
+   "month": "2021-09",
+   "ECU": 806.6,
+   "COL": 284.6,
+   "EM": 265.5,
+   "LATAM": 328.9,
+   "trading_days": 21
+  },
+  {
+   "month": "2021-10",
+   "ECU": 832.0,
+   "COL": 293.1,
+   "EM": 273.9,
+   "LATAM": 336.5,
+   "trading_days": 20
+  },
+  {
+   "month": "2021-11",
+   "ECU": 840.1,
+   "COL": 320.3,
+   "EM": 270.2,
+   "LATAM": 339.7,
+   "trading_days": 20
+  },
+  {
+   "month": "2021-12",
+   "ECU": 875.3,
+   "COL": 348.9,
+   "EM": 274.7,
+   "LATAM": 339.3,
+   "trading_days": 22
+  },
+  {
+   "month": "2022-01",
+   "ECU": 824.5,
+   "COL": 358.0,
+   "EM": 276.7,
+   "LATAM": 340.6,
+   "trading_days": 20
+  },
+  {
+   "month": "2022-02",
+   "ECU": 769.3,
+   "COL": 373.7,
+   "EM": 290.9,
+   "LATAM": 353.8,
+   "trading_days": 19
+  },
+  {
+   "month": "2022-03",
+   "ECU": 802.5,
+   "COL": 367.5,
+   "EM": 309.6,
+   "LATAM": 361.1,
+   "trading_days": 23
+  },
+  {
+   "month": "2022-04",
+   "ECU": 813.5,
+   "COL": 347.3,
+   "EM": 284.9,
+   "LATAM": 345.0,
+   "trading_days": 20
+  },
+  {
+   "month": "2022-05",
+   "ECU": 814.5,
+   "COL": 388.0,
+   "EM": 319.8,
+   "LATAM": 379.5,
+   "trading_days": 21
+  },
+  {
+   "month": "2022-06",
+   "ECU": 979.9,
+   "COL": 392.7,
+   "EM": 321.1,
+   "LATAM": 389.0,
+   "trading_days": 21
+  },
+  {
+   "month": "2022-07",
+   "ECU": 1373.3,
+   "COL": 441.5,
+   "EM": 348.1,
+   "LATAM": 417.1,
+   "trading_days": 20
+  },
+  {
+   "month": "2022-08",
+   "ECU": 1445.4,
+   "COL": 403.5,
+   "EM": 310.3,
+   "LATAM": 383.4,
+   "trading_days": 23
+  },
+  {
+   "month": "2022-09",
+   "ECU": 1565.1,
+   "COL": 426.8,
+   "EM": 320.7,
+   "LATAM": 398.7,
+   "trading_days": 21
+  },
+  {
+   "month": "2022-10",
+   "ECU": 1692.7,
+   "COL": 476.4,
+   "EM": 343.0,
+   "LATAM": 414.3,
+   "trading_days": 20
+  },
+  {
+   "month": "2022-11",
+   "ECU": 1426.4,
+   "COL": 422.1,
+   "EM": 305.7,
+   "LATAM": 372.8,
+   "trading_days": 20
+  },
+  {
+   "month": "2022-12",
+   "ECU": 1309.5,
+   "COL": 387.0,
+   "EM": 282.5,
+   "LATAM": 353.1,
+   "trading_days": 21
+  },
+  {
+   "month": "2023-01",
+   "ECU": 1144.0,
+   "COL": 374.8,
+   "EM": 286.3,
+   "LATAM": 352.1,
+   "trading_days": 20
+  },
+  {
+   "month": "2023-02",
+   "ECU": 1526.0,
+   "COL": 387.3,
+   "EM": 274.5,
+   "LATAM": 342.0,
+   "trading_days": 19
+  },
+  {
+   "month": "2023-03",
+   "ECU": 1822.3,
+   "COL": 416.4,
+   "EM": 291.4,
+   "LATAM": 364.6,
+   "trading_days": 23
+  },
+  {
+   "month": "2023-04",
+   "ECU": 1908.6,
+   "COL": 406.9,
+   "EM": 290.9,
+   "LATAM": 359.9,
+   "trading_days": 20
+  },
+  {
+   "month": "2023-05",
+   "ECU": 1791.3,
+   "COL": 418.8,
+   "EM": 291.0,
+   "LATAM": 357.9,
+   "trading_days": 22
+  },
+  {
+   "month": "2023-06",
+   "ECU": 1884.6,
+   "COL": 371.9,
+   "EM": 276.6,
+   "LATAM": 342.2,
+   "trading_days": 21
+  },
+  {
+   "month": "2023-07",
+   "ECU": 1860.3,
+   "COL": 343.8,
+   "EM": 263.3,
+   "LATAM": 325.8,
+   "trading_days": 20
+  },
+  {
+   "month": "2023-08",
+   "ECU": 1862.4,
+   "COL": 328.9,
+   "EM": 260.3,
+   "LATAM": 324.6,
+   "trading_days": 23
+  },
+  {
+   "month": "2023-09",
+   "ECU": 1773.6,
+   "COL": 334.4,
+   "EM": 264.2,
+   "LATAM": 328.5,
+   "trading_days": 20
+  },
+  {
+   "month": "2023-10",
+   "ECU": 1788.3,
+   "COL": 352.1,
+   "EM": 277.8,
+   "LATAM": 343.2,
+   "trading_days": 21
+  },
+  {
+   "month": "2023-11",
+   "ECU": 1915.4,
+   "COL": 318.4,
+   "EM": 266.1,
+   "LATAM": 335.8,
+   "trading_days": 21
+  },
+  {
+   "month": "2023-12",
+   "ECU": 2055.4,
+   "COL": 295.4,
+   "EM": 247.3,
+   "LATAM": 317.1,
+   "trading_days": 20
+  },
+  {
+   "month": "2024-01",
+   "ECU": 1869.2,
+   "COL": 307.5,
+   "EM": 253.1,
+   "LATAM": 322.2,
+   "trading_days": 21
+  },
+  {
+   "month": "2024-02",
+   "ECU": 1559.9,
+   "COL": 312.0,
+   "EM": 242.7,
+   "LATAM": 312.5,
+   "trading_days": 20
+  },
+  {
+   "month": "2024-03",
+   "ECU": 1261.7,
+   "COL": 299.7,
+   "EM": 235.3,
+   "LATAM": 302.3,
+   "trading_days": 20
+  },
+  {
+   "month": "2024-04",
+   "ECU": 1178.8,
+   "COL": 296.1,
+   "EM": 224.9,
+   "LATAM": 293.0,
+   "trading_days": 22
+  },
+  {
+   "month": "2024-05",
+   "ECU": 1213.3,
+   "COL": 301.1,
+   "EM": 225.3,
+   "LATAM": 300.4,
+   "trading_days": 22
+  },
+  {
+   "month": "2024-06",
+   "ECU": 1374.1,
+   "COL": 317.0,
+   "EM": 236.0,
+   "LATAM": 322.1,
+   "trading_days": 19
+  },
+  {
+   "month": "2024-07",
+   "ECU": 1323.7,
+   "COL": 313.3,
+   "EM": 238.2,
+   "LATAM": 332.4,
+   "trading_days": 22
+  },
+  {
+   "month": "2024-08",
+   "ECU": 1343.2,
+   "COL": 326.0,
+   "EM": 245.0,
+   "LATAM": 334.8,
+   "trading_days": 22
+  },
+  {
+   "month": "2024-09",
+   "ECU": 1217.0,
+   "COL": 328.5,
+   "EM": 238.1,
+   "LATAM": 324.9,
+   "trading_days": 20
+  },
+  {
+   "month": "2024-10",
+   "ECU": 1227.9,
+   "COL": 316.3,
+   "EM": 219.7,
+   "LATAM": 303.9,
+   "trading_days": 22
+  },
+  {
+   "month": "2024-11",
+   "ECU": 1285.3,
+   "COL": 328.1,
+   "EM": 215.5,
+   "LATAM": 301.8,
+   "trading_days": 19
+  },
+  {
+   "month": "2024-12",
+   "ECU": 1208.3,
+   "COL": 326.3,
+   "EM": 217.3,
+   "LATAM": 303.7,
+   "trading_days": 21
+  }
+ ]
+}

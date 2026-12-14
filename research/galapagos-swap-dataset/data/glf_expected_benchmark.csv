@@ -1,0 +1,4 @@
+as_of_date,years_elapsed,expected_cumulative_grant_funding_usd,method,inputs,status
+2024-05-31,0.747,9006571,linear accrual: 12.05m USD/yr x years since 2023-09-01,"T18, T22",derived
+2025-05-31,1.747,21048323,linear accrual: 12.05m USD/yr x years since 2023-09-01,"T18, T22",derived
+2026-05-22,2.721,32793155,linear accrual: 12.05m USD/yr x years since 2023-09-01,"T18, T22",derived
