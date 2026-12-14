@@ -1,0 +1,554 @@
+{
+  "meta": {
+    "dataset": "swaps",
+    "status": "partial",
+    "as_of": "2026-12-14",
+    "description": "One record per debt-for-nature swap. Every fact is an object with value, unit, source, as_of and verified. A null value means not yet sourced.",
+    "warning": "Ecuador (Galápagos) terms are sourced from the Galápagos swap dataset v0.1. The other four deals are not yet sourced; their years and labels are unverified."
+  },
+  "swaps": [
+    {
+      "id": "ecuador-galapagos-2023",
+      "country": "Ecuador",
+      "iso3": "ECU",
+      "deal_name": "Galápagos debt-for-nature swap",
+      "is_primary_case": true,
+      "year_announced": {
+        "value": 2023,
+        "unit": "year",
+        "source": "U.S. International Development Finance Corporation (DFC), \"Financial Close Reached in Largest Debt Conversion for Marine Conservation to Protect the Galápagos\", press release date [S02]",
+        "source_url": "https://www.dfc.gov/media/press-releases/financial-close-reached-largest-debt-conversion-marine-conservation-protect",
+        "as_of": "2023-05-09",
+        "status": "reported",
+        "verified": false,
+        "term_ids": [
+          "T28"
+        ],
+        "note": "Financial close announced 9 May 2023 (DFC press release)."
+      },
+      "closing_date": {
+        "value": "2023-05-09",
+        "unit": "text",
+        "source": "U.S. International Development Finance Corporation (DFC), \"Financial Close Reached in Largest Debt Conversion for Marine Conservation to Protect the Galápagos\", press release date [S02]",
+        "source_url": "https://www.dfc.gov/media/press-releases/financial-close-reached-largest-debt-conversion-marine-conservation-protect",
+        "as_of": "2023-05-09",
+        "status": "reported",
+        "verified": false,
+        "term_ids": [
+          "T28"
+        ],
+        "note": "S01 statement refers to May 11, 2023. Exact settlement date to verify."
+      },
+      "debt_retired_face_value": {
+        "value": 1628.8,
+        "unit": "USD millions",
+        "source": "Ecuador Ministry of Economy and Finance, Investor Relations, \"Debt for Nature (press statement, 2 pp.)\", p.1, tender table [S01]",
+        "source_url": "https://ire.finanzas.gob.ec/content/2023/05/16.05.2023_Debt_for_Nature.pdf",
+        "as_of": "2023-05-16",
+        "status": "conflicting",
+        "verified": false,
+        "term_ids": [
+          "T01"
+        ],
+        "note": "GLF reports (S06 p.13, S07 pp.14-15) say US$1.599 billion repurchased. Reason for the ~US$29.8m gap unknown. Verify in tender-results notice or offering circular."
+      },
+      "debt_purchase_price": {
+        "value": 59,
+        "unit": "percent discount (average)",
+        "source": "Galápagos Life Fund, \"Impact Report (reporting period May 2023 to May 2024)\", p.13 [S06]",
+        "source_url": "https://galapagoslifefund.org.ec/wp-content/uploads/2024/08/annual_IMP-6-light.pdf",
+        "as_of": "2024-05-31",
+        "status": "reported",
+        "verified": false,
+        "term_ids": [
+          "T06"
+        ],
+        "note": "Reuters (S04) says 'near 60% discount'. Purchase price per bond series not yet found."
+      },
+      "new_debt_issued": {
+        "value": 656.0,
+        "unit": "USD millions",
+        "source": "Ecuador Ministry of Economy and Finance, Investor Relations, \"Debt for Nature (press statement, 2 pp.)\", p.1 [S01]",
+        "source_url": "https://ire.finanzas.gob.ec/content/2023/05/16.05.2023_Debt_for_Nature.pdf",
+        "as_of": "2023-05-16",
+        "status": "confirmed",
+        "verified": true,
+        "term_ids": [
+          "T08"
+        ],
+        "note": "Same amount in S02, S03, S05. Funded by the Galápagos Marine Bond issued by GPS Blue Financing DAC."
+      },
+      "conservation_commitment_total": {
+        "value": 450.0,
+        "unit": "USD millions (more than)",
+        "source": "U.S. International Development Finance Corporation (DFC), \"Financial Close Reached in Largest Debt Conversion for Marine Conservation to Protect the Galápagos\", body [S02]",
+        "source_url": "https://www.dfc.gov/media/press-releases/financial-close-reached-largest-debt-conversion-marine-conservation-protect",
+        "as_of": "2023-05-09",
+        "status": "conflicting",
+        "verified": false,
+        "term_ids": [
+          "T21"
+        ],
+        "note": "GLF (S06 p.11) says US$463m total investment."
+      },
+      "commitment_period": {
+        "value": 18.5,
+        "unit": "years",
+        "source": "Ecuador Ministry of Economy and Finance, Investor Relations, \"Debt for Nature (press statement, 2 pp.)\", p.1 [S01]",
+        "source_url": "https://ire.finanzas.gob.ec/content/2023/05/16.05.2023_Debt_for_Nature.pdf",
+        "as_of": "2023-05-16",
+        "status": "confirmed",
+        "verified": true,
+        "term_ids": [
+          "T11"
+        ],
+        "note": "Final maturity November 2041."
+      },
+      "credit_enhancement": {
+        "value": "DFC political risk insurance (US$656m) and IDB guarantee (US$85m)",
+        "unit": "text",
+        "source": "U.S. International Development Finance Corporation (DFC), \"Financial Close Reached in Largest Debt Conversion for Marine Conservation to Protect the Galápagos\", body [S02]",
+        "source_url": "https://www.dfc.gov/media/press-releases/financial-close-reached-largest-debt-conversion-marine-conservation-protect",
+        "as_of": "2023-05-09",
+        "status": "confirmed",
+        "verified": true,
+        "term_ids": [
+          "T13",
+          "T14"
+        ],
+        "note": "Both amounts confirmed in two or more sources (T13, T14)."
+      },
+      "conservation_vehicle": {
+        "value": "Galápagos Life Fund",
+        "unit": "text",
+        "source": "Galápagos Life Fund impact reports [S06, S07]",
+        "as_of": "2025-12",
+        "verified": true,
+        "note": null,
+        "status": "confirmed"
+      },
+      "target_ecosystem": {
+        "value": "Marine (Galápagos Marine Reserve and surrounding waters)",
+        "unit": "text",
+        "source": null,
+        "as_of": "2026-12-14",
+        "verified": false,
+        "note": "Descriptive label; confirm scope against deal documents."
+      },
+      "map_point": {
+        "lat": -0.75,
+        "lon": -90.35,
+        "note": "Approximate display position for the map only. Not a data value."
+      },
+      "sources_to_check": [
+        "Bond offering circular (Euronext Dublin): coupon, amortisation and conservation-payment schedule",
+        "Tender results notice: purchase price per bond series",
+        "IMF Article IV and programme reviews (2024): official debt-stock treatment",
+        "GLF audited financial statements"
+      ],
+      "loan_cost": {
+        "value": 6.975,
+        "unit": "percent",
+        "source": "Ecuador Ministry of Economy and Finance, Investor Relations, \"Debt for Nature (press statement, 2 pp.)\", p.1 [S01]",
+        "source_url": "https://ire.finanzas.gob.ec/content/2023/05/16.05.2023_Debt_for_Nature.pdf",
+        "as_of": "2023-05-16",
+        "status": "confirmed",
+        "verified": true,
+        "term_ids": [
+          "T09"
+        ],
+        "note": "Also S10 p.5 ('Interest rate: 6.975% per year'). Higher than bond coupon (T10); the spread funds conservation payments. All-in cost incl. fees is 7.387% (T30). S12 claims an 11.04% loan rate; no primary source supports that, so not used."
+      },
+      "loan_cost_all_in": {
+        "value": 7.387,
+        "unit": "percent per year",
+        "source": "Pew Bertarelli Ocean Legacy (deal cooperating partner), \"Innovative Financing Tool Helps Protect Galápagos Islands (brief, Feb 2025)\", p.5, Galápagos Marine Loan box [S10]",
+        "source_url": "https://www.pew-bertarelli-ocean-legacy.org/-/media/assets/extranets/pbol/galapagos_brief_v7.pdf",
+        "as_of": "2025-02",
+        "status": "reported",
+        "verified": false,
+        "term_ids": [
+          "T30"
+        ],
+        "note": "Single source, but a deal party."
+      },
+      "bond_coupon": {
+        "value": 5.645,
+        "unit": "percent",
+        "source": "Reuters via Kitco, \"UPDATE 2-Ecuador seals record debt-for-nature swap with Galapagos bond (Reuters, syndicated)\", article body [S04]",
+        "source_url": "https://www.kitco.com/news/off-the-wire/2023-05-09/update-2-ecuador-seals-record-debt-nature-swap-galapagos-bond",
+        "as_of": "2023-05-09",
+        "status": "confirmed",
+        "verified": true,
+        "term_ids": [
+          "T10"
+        ],
+        "note": "Also S10 p.6 ('fixed interest rate of 5.645%') and S11. Offering circular itself not publicly found."
+      }
+    },
+    {
+      "id": "belize-2021",
+      "country": "Belize",
+      "iso3": "BLZ",
+      "deal_name": "Belize blue bond / debt-for-nature swap",
+      "is_primary_case": false,
+      "year_announced": {
+        "value": 2021,
+        "unit": "year",
+        "source": null,
+        "as_of": "2026-12-14",
+        "verified": false,
+        "note": "Entered from memory to label the deal. Must be confirmed against a primary source before publication."
+      },
+      "closing_date": {
+        "value": null,
+        "unit": null,
+        "source": null,
+        "as_of": null,
+        "verified": false
+      },
+      "debt_retired_face_value": {
+        "value": null,
+        "unit": "USD millions",
+        "source": null,
+        "as_of": null,
+        "verified": false
+      },
+      "debt_purchase_price": {
+        "value": null,
+        "unit": "USD millions",
+        "source": null,
+        "as_of": null,
+        "verified": false
+      },
+      "new_debt_issued": {
+        "value": null,
+        "unit": "USD millions",
+        "source": null,
+        "as_of": null,
+        "verified": false
+      },
+      "conservation_commitment_total": {
+        "value": null,
+        "unit": "USD millions",
+        "source": null,
+        "as_of": null,
+        "verified": false
+      },
+      "commitment_period": {
+        "value": null,
+        "unit": "years",
+        "source": null,
+        "as_of": null,
+        "verified": false
+      },
+      "credit_enhancement": {
+        "value": null,
+        "unit": "text",
+        "source": null,
+        "as_of": null,
+        "verified": false,
+        "note": "Provider and type of guarantee or insurance, if any."
+      },
+      "conservation_vehicle": {
+        "value": null,
+        "unit": "text",
+        "source": null,
+        "as_of": null,
+        "verified": false
+      },
+      "target_ecosystem": {
+        "value": "Marine",
+        "unit": "text",
+        "source": null,
+        "as_of": "2026-12-14",
+        "verified": false,
+        "note": "Descriptive label; confirm scope against deal documents."
+      },
+      "map_point": {
+        "lat": 17.25,
+        "lon": -88.75,
+        "note": "Approximate display position for the map only. Not a data value."
+      },
+      "sources_to_check": [
+        "Deal press release from the government or arranger",
+        "Bond offering memorandum / prospectus for the new conservation-linked bond",
+        "Credit-enhancement provider announcement (e.g., guarantee or insurance agreement)",
+        "Conservation fund annual reports"
+      ]
+    },
+    {
+      "id": "barbados-2024",
+      "country": "Barbados",
+      "iso3": "BRB",
+      "deal_name": "Barbados debt-for-climate resilience swap",
+      "is_primary_case": false,
+      "year_announced": {
+        "value": 2024,
+        "unit": "year",
+        "source": null,
+        "as_of": "2026-12-14",
+        "verified": false,
+        "note": "Entered from memory to label the deal. Must be confirmed against a primary source before publication."
+      },
+      "closing_date": {
+        "value": null,
+        "unit": null,
+        "source": null,
+        "as_of": null,
+        "verified": false
+      },
+      "debt_retired_face_value": {
+        "value": null,
+        "unit": "USD millions",
+        "source": null,
+        "as_of": null,
+        "verified": false
+      },
+      "debt_purchase_price": {
+        "value": null,
+        "unit": "USD millions",
+        "source": null,
+        "as_of": null,
+        "verified": false
+      },
+      "new_debt_issued": {
+        "value": null,
+        "unit": "USD millions",
+        "source": null,
+        "as_of": null,
+        "verified": false
+      },
+      "conservation_commitment_total": {
+        "value": null,
+        "unit": "USD millions",
+        "source": null,
+        "as_of": null,
+        "verified": false
+      },
+      "commitment_period": {
+        "value": null,
+        "unit": "years",
+        "source": null,
+        "as_of": null,
+        "verified": false
+      },
+      "credit_enhancement": {
+        "value": null,
+        "unit": "text",
+        "source": null,
+        "as_of": null,
+        "verified": false,
+        "note": "Provider and type of guarantee or insurance, if any."
+      },
+      "conservation_vehicle": {
+        "value": null,
+        "unit": "text",
+        "source": null,
+        "as_of": null,
+        "verified": false
+      },
+      "target_ecosystem": {
+        "value": "Climate resilience (water and sewerage)",
+        "unit": "text",
+        "source": null,
+        "as_of": "2026-12-14",
+        "verified": false,
+        "note": "Descriptive label; confirm scope against deal documents."
+      },
+      "map_point": {
+        "lat": 13.19,
+        "lon": -59.54,
+        "note": "Approximate display position for the map only. Not a data value."
+      },
+      "sources_to_check": [
+        "Deal press release from the government or arranger",
+        "Bond offering memorandum / prospectus for the new conservation-linked bond",
+        "Credit-enhancement provider announcement (e.g., guarantee or insurance agreement)",
+        "Conservation fund annual reports"
+      ]
+    },
+    {
+      "id": "gabon-2023",
+      "country": "Gabon",
+      "iso3": "GAB",
+      "deal_name": "Gabon debt-for-nature swap",
+      "is_primary_case": false,
+      "year_announced": {
+        "value": 2023,
+        "unit": "year",
+        "source": null,
+        "as_of": "2026-12-14",
+        "verified": false,
+        "note": "Entered from memory to label the deal. Must be confirmed against a primary source before publication."
+      },
+      "closing_date": {
+        "value": null,
+        "unit": null,
+        "source": null,
+        "as_of": null,
+        "verified": false
+      },
+      "debt_retired_face_value": {
+        "value": null,
+        "unit": "USD millions",
+        "source": null,
+        "as_of": null,
+        "verified": false
+      },
+      "debt_purchase_price": {
+        "value": null,
+        "unit": "USD millions",
+        "source": null,
+        "as_of": null,
+        "verified": false
+      },
+      "new_debt_issued": {
+        "value": null,
+        "unit": "USD millions",
+        "source": null,
+        "as_of": null,
+        "verified": false
+      },
+      "conservation_commitment_total": {
+        "value": null,
+        "unit": "USD millions",
+        "source": null,
+        "as_of": null,
+        "verified": false
+      },
+      "commitment_period": {
+        "value": null,
+        "unit": "years",
+        "source": null,
+        "as_of": null,
+        "verified": false
+      },
+      "credit_enhancement": {
+        "value": null,
+        "unit": "text",
+        "source": null,
+        "as_of": null,
+        "verified": false,
+        "note": "Provider and type of guarantee or insurance, if any."
+      },
+      "conservation_vehicle": {
+        "value": null,
+        "unit": "text",
+        "source": null,
+        "as_of": null,
+        "verified": false
+      },
+      "target_ecosystem": {
+        "value": "Marine",
+        "unit": "text",
+        "source": null,
+        "as_of": "2026-12-14",
+        "verified": false,
+        "note": "Descriptive label; confirm scope against deal documents."
+      },
+      "map_point": {
+        "lat": -0.8,
+        "lon": 11.6,
+        "note": "Approximate display position for the map only. Not a data value."
+      },
+      "sources_to_check": [
+        "Deal press release from the government or arranger",
+        "Bond offering memorandum / prospectus for the new conservation-linked bond",
+        "Credit-enhancement provider announcement (e.g., guarantee or insurance agreement)",
+        "Conservation fund annual reports"
+      ]
+    },
+    {
+      "id": "el-salvador-2024",
+      "country": "El Salvador",
+      "iso3": "SLV",
+      "deal_name": "El Salvador debt-for-nature swap",
+      "is_primary_case": false,
+      "year_announced": {
+        "value": 2024,
+        "unit": "year",
+        "source": null,
+        "as_of": "2026-12-14",
+        "verified": false,
+        "note": "Entered from memory to label the deal. Must be confirmed against a primary source before publication."
+      },
+      "closing_date": {
+        "value": null,
+        "unit": null,
+        "source": null,
+        "as_of": null,
+        "verified": false
+      },
+      "debt_retired_face_value": {
+        "value": null,
+        "unit": "USD millions",
+        "source": null,
+        "as_of": null,
+        "verified": false
+      },
+      "debt_purchase_price": {
+        "value": null,
+        "unit": "USD millions",
+        "source": null,
+        "as_of": null,
+        "verified": false
+      },
+      "new_debt_issued": {
+        "value": null,
+        "unit": "USD millions",
+        "source": null,
+        "as_of": null,
+        "verified": false
+      },
+      "conservation_commitment_total": {
+        "value": null,
+        "unit": "USD millions",
+        "source": null,
+        "as_of": null,
+        "verified": false
+      },
+      "commitment_period": {
+        "value": null,
+        "unit": "years",
+        "source": null,
+        "as_of": null,
+        "verified": false
+      },
+      "credit_enhancement": {
+        "value": null,
+        "unit": "text",
+        "source": null,
+        "as_of": null,
+        "verified": false,
+        "note": "Provider and type of guarantee or insurance, if any."
+      },
+      "conservation_vehicle": {
+        "value": null,
+        "unit": "text",
+        "source": null,
+        "as_of": null,
+        "verified": false
+      },
+      "target_ecosystem": {
+        "value": "Freshwater (Lempa River basin)",
+        "unit": "text",
+        "source": null,
+        "as_of": "2026-12-14",
+        "verified": false,
+        "note": "Descriptive label; confirm scope against deal documents."
+      },
+      "map_point": {
+        "lat": 13.8,
+        "lon": -88.9,
+        "note": "Approximate display position for the map only. Not a data value."
+      },
+      "sources_to_check": [
+        "Deal press release from the government or arranger",
+        "Bond offering memorandum / prospectus for the new conservation-linked bond",
+        "Credit-enhancement provider announcement (e.g., guarantee or insurance agreement)",
+        "Conservation fund annual reports"
+      ]
+    }
+  ]
+}

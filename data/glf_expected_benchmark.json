@@ -1,0 +1,31 @@
+{
+  "dataset": "glf_expected_benchmark",
+  "version": "0.1",
+  "built": "2026-12-14",
+  "records": [
+    {
+      "as_of_date": "2024-05-31",
+      "years_elapsed": 0.747,
+      "expected_cumulative_grant_funding_usd": 9006571,
+      "method": "linear accrual: 12.05m USD/yr x years since 2023-09-01",
+      "inputs": "T18, T22",
+      "status": "derived"
+    },
+    {
+      "as_of_date": "2025-05-31",
+      "years_elapsed": 1.747,
+      "expected_cumulative_grant_funding_usd": 21048323,
+      "method": "linear accrual: 12.05m USD/yr x years since 2023-09-01",
+      "inputs": "T18, T22",
+      "status": "derived"
+    },
+    {
+      "as_of_date": "2026-05-22",
+      "years_elapsed": 2.721,
+      "expected_cumulative_grant_funding_usd": 32793155,
+      "method": "linear accrual: 12.05m USD/yr x years since 2023-09-01",
+      "inputs": "T18, T22",
+      "status": "derived"
+    }
+  ]
+}

@@ -1,0 +1,319 @@
+{
+  "as_of": "2026-12-14",
+  "conventions": {
+    "fact object": "Every figure in swaps.json is stored as {value, unit, source, as_of, status, verified}. value is null until sourced. status uses the research dataset's labels (below). verified is true only when status is confirmed.",
+    "currency": "U.S. dollars, nominal, in millions unless the unit says otherwise.",
+    "dates": "ISO 8601 (YYYY-MM-DD).",
+    "spreads": "Basis points (1 bp = 0.01 percentage point).",
+    "status labels": "confirmed = same figure in two or more independent sources; reported = one source, no conflict found; conflicting = sources disagree (the value shown is from the cited source, others are in notes); needs_verification = secondary source only or a judgement in extraction; inferred = our reading of the text, explained in notes."
+  },
+  "datasets": {
+    "swaps": {
+      "file": "data/swaps.json",
+      "csv": "data/csv/swaps.csv",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "description": "Stable identifier used in URLs, e.g. deal.html?id=ecuador-galapagos-2023."
+        },
+        {
+          "name": "country / iso3",
+          "type": "string",
+          "description": "Country name and ISO 3166-1 alpha-3 code."
+        },
+        {
+          "name": "deal_name",
+          "type": "string",
+          "description": "Descriptive name of the transaction."
+        },
+        {
+          "name": "is_primary_case",
+          "type": "boolean",
+          "description": "True for the Galápagos swap, the project's main case study."
+        },
+        {
+          "name": "year_announced",
+          "type": "fact object {value, unit, source, as_of, verified}",
+          "description": "Year the deal was publicly announced."
+        },
+        {
+          "name": "closing_date",
+          "type": "fact object {value, unit, source, as_of, verified}",
+          "description": "Date the transaction settled."
+        },
+        {
+          "name": "debt_retired_face_value",
+          "type": "fact object {value, unit, source, as_of, verified}",
+          "description": "Face value of the existing debt bought back or retired (USD millions)."
+        },
+        {
+          "name": "debt_purchase_price",
+          "type": "fact object {value, unit, source, as_of, verified}",
+          "description": "Price paid to retire the debt; for Ecuador, the average discount to face value (percent), since per-series prices are not yet sourced."
+        },
+        {
+          "name": "new_debt_issued",
+          "type": "fact object {value, unit, source, as_of, verified}",
+          "description": "Face value of the new conservation-linked debt (USD millions)."
+        },
+        {
+          "name": "conservation_commitment_total",
+          "type": "fact object {value, unit, source, as_of, verified}",
+          "description": "Total conservation funding the government committed to (USD millions)."
+        },
+        {
+          "name": "commitment_period",
+          "type": "fact object {value, unit, source, as_of, verified}",
+          "description": "Length of the conservation funding commitment (years)."
+        },
+        {
+          "name": "credit_enhancement",
+          "type": "fact object {value, unit, source, as_of, verified}",
+          "description": "Guarantee or insurance provider and type."
+        },
+        {
+          "name": "conservation_vehicle",
+          "type": "fact object {value, unit, source, as_of, verified}",
+          "description": "Fund or trust that receives and disburses conservation money."
+        },
+        {
+          "name": "target_ecosystem",
+          "type": "fact object {value, unit, source, as_of, verified}",
+          "description": "Ecosystem or sector the commitments cover."
+        },
+        {
+          "name": "map_point",
+          "type": "object {lat, lon}",
+          "description": "Approximate display position for the map. Not a research variable."
+        },
+        {
+          "name": "sources_to_check",
+          "type": "array of string",
+          "description": "Primary documents to consult when filling in the record."
+        }
+      ]
+    },
+    "galapagos_deal_terms": {
+      "file": "data/galapagos_deal_terms.json",
+      "csv": "data/csv/galapagos_deal_terms.csv",
+      "fields": [
+        {
+          "name": "term_id",
+          "type": "string",
+          "description": "Stable id, T01 onward. Never reused."
+        },
+        {
+          "name": "category",
+          "type": "string",
+          "description": "debt_operation, new_financing, credit_enhancement, fiscal_effect, conservation_commitment, policy_commitment, governance or parties."
+        },
+        {
+          "name": "item",
+          "type": "string",
+          "description": "Plain-English name of the term."
+        },
+        {
+          "name": "value",
+          "type": "number or blank",
+          "description": "Value as printed in the source, not rounded. Blank for text and date terms."
+        },
+        {
+          "name": "unit",
+          "type": "string",
+          "description": "USD, percent, years, km2, etc. '(more than)', '(approx.)' and '(projection)' carry the source's own hedge."
+        },
+        {
+          "name": "as_of_date",
+          "type": "date",
+          "description": "Date of the source statement, or the period end it describes."
+        },
+        {
+          "name": "source_id / source_location",
+          "type": "string",
+          "description": "Key into sources, and the page or section."
+        },
+        {
+          "name": "source_quote",
+          "type": "string",
+          "description": "Exact wording from the source, lightly trimmed."
+        },
+        {
+          "name": "status",
+          "type": "string",
+          "description": "See status labels above."
+        },
+        {
+          "name": "notes",
+          "type": "string",
+          "description": "Conflicts, caveats and what to verify next."
+        }
+      ]
+    },
+    "glf_funding": {
+      "file": "data/glf_funding.json",
+      "csv": "data/csv/glf_funding.csv",
+      "fields": [
+        {
+          "name": "record_id",
+          "type": "string",
+          "description": "Stable id, F01 onward."
+        },
+        {
+          "name": "flow_type",
+          "type": "string",
+          "description": "received_operational, received_endowment, endowment_value, available_balance, committed (approved, not yet paid), disbursed_grants, disbursed_government (paid out), pipeline (shortlisted, not committed)."
+        },
+        {
+          "name": "item",
+          "type": "string",
+          "description": "Description."
+        },
+        {
+          "name": "amount_usd",
+          "type": "number",
+          "description": "Nominal U.S. dollars as printed."
+        },
+        {
+          "name": "period_start / as_of_date",
+          "type": "date",
+          "description": "Start of the period a flow covers (blank for balances), and the balance date or period end."
+        },
+        {
+          "name": "source_id, source_location, source_quote, status, notes",
+          "type": "string",
+          "description": "As in galapagos_deal_terms. Committed rows can overlap (e.g. F15 includes F13 and F14; F17 is cumulative): do not add them without checking."
+        }
+      ]
+    },
+    "sources": {
+      "file": "data/sources.json",
+      "csv": "data/csv/sources.csv",
+      "fields": [
+        {
+          "name": "source_id",
+          "type": "string",
+          "description": "S01 onward."
+        },
+        {
+          "name": "title / publisher",
+          "type": "string",
+          "description": "As shown on the document."
+        },
+        {
+          "name": "source_type",
+          "type": "string",
+          "description": "government, deal party press release, fund report, news, and so on."
+        },
+        {
+          "name": "published / accessed",
+          "type": "date",
+          "description": "Publication date (precision varies) and the date we read it."
+        },
+        {
+          "name": "url",
+          "type": "string",
+          "description": "Link used."
+        },
+        {
+          "name": "tier",
+          "type": "string",
+          "description": "primary = a party to the deal or the fund itself; secondary = media or third party."
+        }
+      ]
+    },
+    "spreads": {
+      "file": "data/spreads.json",
+      "csv": "data/csv/spreads.csv",
+      "fields": [
+        {
+          "name": "dates",
+          "type": "array of date",
+          "description": "Trading days, 2021-01-01 to 2024-12-31. Days on which every series repeats the prior value (usually U.S. holidays) are dropped in the JSON; the CSV keeps them with carried_forward = 1."
+        },
+        {
+          "name": "ECU",
+          "type": "number (bp)",
+          "description": "J.P. Morgan EMBIG spread, Ecuador. BCRP series PD43666XD."
+        },
+        {
+          "name": "EMBIG_EM / EMBIG_LATAM",
+          "type": "number (bp)",
+          "description": "Emerging-market and Latin America composites (PD43670XD, PD43662XD). EMBIG_EM is the event-study benchmark."
+        },
+        {
+          "name": "COL, PER, BRA, CHL, MEX, ARG",
+          "type": "number (bp)",
+          "description": "Country spreads (PD43669XD, PD43663XD, PD43665XD, PD43671XD, PD43667XD, PD43664XD)."
+        },
+        {
+          "name": "source",
+          "type": "",
+          "description": "Banco Central de Reserva del Perú, based on J.P. Morgan; downloaded 2026-12-14. Uses J.P. Morgan's post-September-2026 method."
+        }
+      ]
+    },
+    "controls": {
+      "file": "data/controls.json",
+      "csv": "data/csv/controls.csv",
+      "fields": [
+        {
+          "name": "brent_usd_bbl",
+          "type": "number",
+          "description": "Brent crude spot price, US$ per barrel (FRED DCOILBRENTEU)."
+        },
+        {
+          "name": "ust10_pct",
+          "type": "number",
+          "description": "10-year U.S. Treasury yield, percent (FRED DGS10)."
+        },
+        {
+          "name": "vix",
+          "type": "number",
+          "description": "CBOE Volatility Index (FRED VIXCLS). Blank = no observation that day."
+        }
+      ]
+    },
+    "events": {
+      "file": "data/events.json",
+      "csv": "data/csv/events.csv",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "description": "Event identifier."
+        },
+        {
+          "name": "swap_id",
+          "type": "string or null",
+          "description": "Links to swaps.id; null for confounders."
+        },
+        {
+          "name": "type",
+          "type": "string",
+          "description": "swap (an event we study) or confounder (an event we control for)."
+        },
+        {
+          "name": "description",
+          "type": "string",
+          "description": "What happened."
+        },
+        {
+          "name": "date",
+          "type": "date or null",
+          "description": "Date of the event; null until confirmed."
+        },
+        {
+          "name": "source",
+          "type": "string or null",
+          "description": "Dated primary source for the event."
+        },
+        {
+          "name": "verified",
+          "type": "boolean",
+          "description": "Checked a second time against the source."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Analysis · Galápagos Swap Monitor</title>
+  <meta name="description" content="Event study of Ecuador's sovereign bond spreads around the 2023 Galápagos debt-for-nature swap.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/vendor/chart.umd.min.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body data-page="analysis">
+<main id="main" class="wrap">
+  <section class="hero">
+    <div class="badges"><span class="badge muted">Research question 1</span><span class="badge ok">Pre-registered</span></div>
+    <h1>Did the swap change Ecuador's borrowing costs?</h1>
+    <p class="lead">The bond market reprices a country's debt every day. If investors saw the swap as making Ecuador a safer borrower, the extra interest they demand over U.S. Treasuries (the "spread") should have fallen when the deal became public, by more than global markets alone would explain.</p>
+    <p class="toc">On this page:
+      <a href="#results">Results</a>
+      <a href="#approach">Approach</a>
+      <a href="#power">How much can this test detect?</a>
+      <a href="#robustness-sec">Robustness</a>
+      <a href="#caveats-sec">Caveats</a>
+      <a href="#peers">Peers</a>
+      <a href="#events">Event dates</a>
+    </p>
+  </section>
+
+  <section id="results">
+    <h2>Results</h2>
+    <div class="callout" id="verdict"></div>
+    <p class="prose"><strong>Bottom line.</strong> The evidence is suggestive, not conclusive. Ecuador's spread fell sharply around the swap, but the primary test does not clear the conventional 5% bar. The larger fall through settlement is statistically clearer, but part of it may be mechanical: the tender offer itself pushed up the prices of the bonds being bought back, and those bonds are part of Ecuador's spread index.</p>
+    <div id="analysis-figs"></div>
+  </section>
+
+  <section id="approach">
+    <h2>Approach, in plain English</h2>
+    <div class="grid two">
+      <div class="card">
+        <h3>1. Learn what is "normal"</h3>
+        <p>Over 120 trading days before the deal (18 Oct 2022 to 11 Apr 2023), measure how Ecuador's daily spread moves with the emerging-market average, oil prices and U.S. interest rates.</p>
+      </div>
+      <div class="card">
+        <h3>2. Compare actual with predicted</h3>
+        <p>Around the deal, use what global markets actually did to predict Ecuador's spread. The difference between actual and predicted is the <em>abnormal change</em>. Adding it up over a window gives the estimated effect.</p>
+      </div>
+      <div class="card">
+        <h3>3. Ask whether it is unusual</h3>
+        <p>Repeat the calculation for every window of the same length in a period with no swap news (March 2022 to April 2023). The p-value is the share of those "placebo" windows with a change at least as large.</p>
+      </div>
+      <div class="card">
+        <h3>4. Decided in advance</h3>
+        <p>Windows, the model and the tests were written down and locked before any spread data was downloaded. See the <a href="methodology.html">Methodology</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="power">
+    <h2>How much can this test detect?</h2>
+    <div class="prose" id="mde"></div>
+  </section>
+
+  <section id="robustness-sec">
+    <h2>Robustness checks</h2>
+    <p class="prose">Each row changes one choice and re-estimates. If a result only appears under one specification, it is fragile. Moving day 0 to the Ministry's confirmation (28 April) shrinks the H1 estimate a lot, which suggests most of the move happened on the launch day itself.</p>
+    <div id="robustness"></div>
+  </section>
+
+  <section id="caveats-sec">
+    <h2>Caveats and confounders</h2>
+    <ul class="prose" id="caveats"></ul>
+  </section>
+
+  <section id="peers">
+    <h2>Ecuador and its peers (descriptive)</h2>
+    <p class="prose">The original plan included a synthetic control (a weighted blend of peer countries). It was dropped before estimation because no free daily spread data exists for most of the planned peers; the change is logged in the <a href="changelog.html">changelog</a>. The chart below is descriptive context only.</p>
+    <div id="h3-fig"></div>
+  </section>
+
+  <section id="events">
+    <h2>Event dates</h2>
+    <p class="prose">The news arrived in pieces, so the study uses the first day the market could trade on the deal (day 0) and tests alternatives.</p>
+    <div id="events-table"></div>
+  </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galápagos Swap Monitor</title>
+  <meta name="description" content="Independent research on Ecuador's 2023 Galápagos debt-for-nature swap: borrowing costs, conservation funding, and comparisons with other swaps.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/vendor/chart.umd.min.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body data-page="overview">
+<main id="main" class="wrap">
+
+  <section class="hero">
+    <div class="badges">
+      <span class="badge">Independent research project</span>
+      <span class="badge warn">Early release</span>
+    </div>
+    <h1>Did the Galápagos debt-for-nature swap pay off, for Ecuador's finances and for the ocean?</h1>
+    <p class="lead">In 2023, Ecuador refinanced part of its external debt in exchange for long-term commitments to fund marine conservation around the Galápagos Islands. This project tests, with transparent methods and public data, whether the deal changed Ecuador's borrowing costs, whether the promised conservation money is arriving on schedule, and how the deal compares with similar swaps elsewhere.</p>
+    <p class="toc">On this page:
+      <a href="#questions">Research questions</a>
+      <a href="#how">How it works</a>
+      <a href="#roadmap">Roadmap</a>
+      <a href="#deeper">Go deeper</a>
+    </p>
+    <div class="stats" id="stats" aria-live="polite"></div>
+    <div class="callout" id="headline"></div>
+    <div id="fig-overview"></div>
+  </section>
+
+  <section id="questions">
+    <h2>Research questions</h2>
+    <div class="grid three">
+      <div class="card">
+        <span class="badge muted">Q1 · Fiscal</span>
+        <h3>Borrowing costs</h3>
+        <p>Did the swap change Ecuador's sovereign borrowing costs, compared with similar countries and with what would likely have happened without it?</p>
+        <a href="analysis.html">See the analysis →</a>
+      </div>
+      <div class="card">
+        <span class="badge muted">Q2 · Delivery</span>
+        <h3>Disbursement</h3>
+        <p>Is the conservation funding Ecuador committed to actually being disbursed, and on schedule?</p>
+        <a href="tracker.html">See the tracker →</a>
+      </div>
+      <div class="card">
+        <span class="badge muted">Q3 · Design</span>
+        <h3>Deal features</h3>
+        <p>Across debt-for-nature swaps, which deal features are associated with better fiscal and conservation outcomes?</p>
+        <a href="swaps.html">See the comparison →</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <h2>How it works</h2>
+    <div class="steps">
+      <div class="step"><span class="n">01</span><span class="tag">collect</span><h3>Gather primary sources</h3><p>Deal documents, bond prospectuses, fund reports, and official statistics from Ecuador's Ministry of Finance, Central Bank, the IMF and the World Bank.</p></div>
+      <div class="step"><span class="n">02</span><span class="tag">verify</span><h3>Source every figure</h3><p>Each number carries its document, page and "as of" date, and is checked a second time before it is marked verified.</p></div>
+      <div class="step"><span class="n">03</span><span class="tag">analyze</span><h3>Test pre-registered hypotheses</h3><p>An event study on bond spreads and a peer-country comparison, with methods written down before results are examined.</p></div>
+      <div class="step"><span class="n">04</span><span class="tag">publish</span><h3>Report honestly</h3><p>Confidence intervals, confounders and sample-size limits are reported alongside every result, including null or inconclusive ones.</p></div>
+    </div>
+  </section>
+
+  <section id="roadmap">
+    <h2>Roadmap</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Phase</th><th>Goal</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>Site structure, data standards and pre-registration</td><td><span class="badge ok">Done</span></td></tr>
+          <tr><td>2</td><td>Source the Galápagos deal terms and Life Fund flows</td><td><span class="badge ok">Done (v0.2)</span></td></tr>
+          <tr><td>3</td><td>Collect spread data and run the pre-registered event study</td><td><span class="badge ok">Done</span></td></tr>
+          <tr><td>4</td><td>Source terms for Belize, Barbados, Gabon and El Salvador; compare deal features</td><td><span class="badge warn">Next</span></td></tr>
+          <tr><td>5</td><td>Track new Life Fund reports and update the tracker</td><td><span class="badge muted">Ongoing</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="deeper">
+    <h2>Go deeper</h2>
+    <div class="grid three">
+      <a class="card" href="methodology.html"><h3>Methodology</h3><p>Hypotheses, the event-study design, confounders and limits.</p><span class="more">Read →</span></a>
+      <a class="card" href="data.html"><h3>Data</h3><p>Every dataset as JSON and CSV, with a data dictionary.</p><span class="more">Download →</span></a>
+      <a class="card" href="map.html"><h3>Map</h3><p>Where debt-for-nature swaps have been signed.</p><span class="more">Explore →</span></a>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

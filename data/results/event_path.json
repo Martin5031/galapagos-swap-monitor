@@ -1,0 +1,451 @@
+{
+  "meta": {
+    "as_of": "2026-12-14",
+    "plan_version": "1.1",
+    "event_day0": "2023-04-26",
+    "event_day0_label": "Credit Suisse tender offer launched",
+    "unit": "basis points (bp); negative = spread fell = cheaper borrowing",
+    "sources": [
+      {
+        "name": "Banco Central de Reserva del Perú, daily EMBIG spreads (JPMorgan), series PD43666XD (Ecuador), PD43670XD (EM composite)",
+        "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/diarias/tasas-de-interes-embig-variacion-en-pbs",
+        "downloaded": "2026-12-14"
+      },
+      {
+        "name": "FRED: DCOILBRENTEU, DGS10, VIXCLS",
+        "url": "https://fred.stlouisfed.org/",
+        "downloaded": "2026-12-14"
+      }
+    ],
+    "method": "Event study. Model fitted on 120 trading days (18 Oct 2022 to 11 Apr 2023): daily change in Ecuador's spread on changes in the EMBIG EM composite, log Brent price and 10-year US Treasury yield. Abnormal change = actual minus predicted. Inference by placebo windows (1 Mar 2022 to 11 Apr 2023) and parametric SE."
+  },
+  "rows": [
+    {
+      "day": -30,
+      "date": "2023-03-15",
+      "ecu_spread_bp": 1888.4,
+      "abnormal_bp": 97.3,
+      "cac_from_day0_bp": null
+    },
+    {
+      "day": -29,
+      "date": "2023-03-16",
+      "ecu_spread_bp": 1907.1,
+      "abnormal_bp": 37.7,
+      "cac_from_day0_bp": null
+    },
+    {
+      "day": -28,
+      "date": "2023-03-17",
+      "ecu_spread_bp": 1965.3,
+      "abnormal_bp": 44.7,
+      "cac_from_day0_bp": null
+    },
+    {
+      "day": -27,
+      "date": "2023-03-20",
+      "ecu_spread_bp": 1963.3,
+      "abnormal_bp": -6.9,
+      "cac_from_day0_bp": null
+    },
+    {
+      "day": -26,
+      "date": "2023-03-21",
+      "ecu_spread_bp": 1898.3,
+      "abnormal_bp": -58.8,
+      "cac_from_day0_bp": null
+    },
+    {
+      "day": -25,
+      "date": "2023-03-22",
+      "ecu_spread_bp": 1884.2,
+      "abnormal_bp": -31.0,
+      "cac_from_day0_bp": null
+    },
+    {
+      "day": -24,
+      "date": "2023-03-23",
+      "ecu_spread_bp": 1835.7,
+      "abnormal_bp": -23.9,
+      "cac_from_day0_bp": null
+    },
+    {
+      "day": -23,
+      "date": "2023-03-24",
+      "ecu_spread_bp": 1850.6,
+      "abnormal_bp": 8.1,
+      "cac_from_day0_bp": null
+    },
+    {
+      "day": -22,
+      "date": "2023-03-27",
+      "ecu_spread_bp": 1833.7,
+      "abnormal_bp": -2.1,
+      "cac_from_day0_bp": null
+    },
+    {
+      "day": -21,
+      "date": "2023-03-28",
+      "ecu_spread_bp": 1966.3,
+      "abnormal_bp": 118.6,
+      "cac_from_day0_bp": null
+    },
+    {
+      "day": -20,
+      "date": "2023-03-29",
+      "ecu_spread_bp": 1929.2,
+      "abnormal_bp": -45.4,
+      "cac_from_day0_bp": null
+    },
+    {
+      "day": -19,
+      "date": "2023-03-30",
+      "ecu_spread_bp": 1988.7,
+      "abnormal_bp": 61.7,
+      "cac_from_day0_bp": null
+    },
+    {
+      "day": -18,
+      "date": "2023-03-31",
+      "ecu_spread_bp": 1933.5,
+      "abnormal_bp": -52.3,
+      "cac_from_day0_bp": null
+    },
+    {
+      "day": -17,
+      "date": "2023-04-03",
+      "ecu_spread_bp": 1890.5,
+      "abnormal_bp": -20.9,
+      "cac_from_day0_bp": null
+    },
+    {
+      "day": -16,
+      "date": "2023-04-04",
+      "ecu_spread_bp": 1919.5,
+      "abnormal_bp": 28.9,
+      "cac_from_day0_bp": null
+    },
+    {
+      "day": -15,
+      "date": "2023-04-05",
+      "ecu_spread_bp": 1976.9,
+      "abnormal_bp": 57.5,
+      "cac_from_day0_bp": null
+    },
+    {
+      "day": -14,
+      "date": "2023-04-06",
+      "ecu_spread_bp": 1987.3,
+      "abnormal_bp": 7.1,
+      "cac_from_day0_bp": null
+    },
+    {
+      "day": -13,
+      "date": "2023-04-07",
+      "ecu_spread_bp": 1981.7,
+      "abnormal_bp": -10.2,
+      "cac_from_day0_bp": null
+    },
+    {
+      "day": -12,
+      "date": "2023-04-10",
+      "ecu_spread_bp": 1985.9,
+      "abnormal_bp": -6.3,
+      "cac_from_day0_bp": null
+    },
+    {
+      "day": -11,
+      "date": "2023-04-11",
+      "ecu_spread_bp": 1963.2,
+      "abnormal_bp": -25.2,
+      "cac_from_day0_bp": null
+    },
+    {
+      "day": -10,
+      "date": "2023-04-12",
+      "ecu_spread_bp": 1943.1,
+      "abnormal_bp": -20.4,
+      "cac_from_day0_bp": null
+    },
+    {
+      "day": -9,
+      "date": "2023-04-13",
+      "ecu_spread_bp": 1938.2,
+      "abnormal_bp": -10.1,
+      "cac_from_day0_bp": null
+    },
+    {
+      "day": -8,
+      "date": "2023-04-14",
+      "ecu_spread_bp": 1899.3,
+      "abnormal_bp": -37.1,
+      "cac_from_day0_bp": null
+    },
+    {
+      "day": -7,
+      "date": "2023-04-17",
+      "ecu_spread_bp": 1876.8,
+      "abnormal_bp": -43.2,
+      "cac_from_day0_bp": null
+    },
+    {
+      "day": -6,
+      "date": "2023-04-18",
+      "ecu_spread_bp": 1871.5,
+      "abnormal_bp": -15.8,
+      "cac_from_day0_bp": null
+    },
+    {
+      "day": -5,
+      "date": "2023-04-19",
+      "ecu_spread_bp": 1868.7,
+      "abnormal_bp": -24.1,
+      "cac_from_day0_bp": null
+    },
+    {
+      "day": -4,
+      "date": "2023-04-20",
+      "ecu_spread_bp": 1890.5,
+      "abnormal_bp": 10.5,
+      "cac_from_day0_bp": null
+    },
+    {
+      "day": -3,
+      "date": "2023-04-21",
+      "ecu_spread_bp": 1899.3,
+      "abnormal_bp": 9.2,
+      "cac_from_day0_bp": null
+    },
+    {
+      "day": -2,
+      "date": "2023-04-24",
+      "ecu_spread_bp": 1926.5,
+      "abnormal_bp": 18.3,
+      "cac_from_day0_bp": null
+    },
+    {
+      "day": -1,
+      "date": "2023-04-25",
+      "ecu_spread_bp": 1930.7,
+      "abnormal_bp": 15.9,
+      "cac_from_day0_bp": null
+    },
+    {
+      "day": 0,
+      "date": "2023-04-26",
+      "ecu_spread_bp": 1851.6,
+      "abnormal_bp": -83.7,
+      "cac_from_day0_bp": -83.7
+    },
+    {
+      "day": 1,
+      "date": "2023-04-27",
+      "ecu_spread_bp": 1800.1,
+      "abnormal_bp": -57.9,
+      "cac_from_day0_bp": -141.6
+    },
+    {
+      "day": 2,
+      "date": "2023-04-28",
+      "ecu_spread_bp": 1770.4,
+      "abnormal_bp": -14.2,
+      "cac_from_day0_bp": -155.8
+    },
+    {
+      "day": 3,
+      "date": "2023-05-01",
+      "ecu_spread_bp": 1755.3,
+      "abnormal_bp": -18.1,
+      "cac_from_day0_bp": -173.8
+    },
+    {
+      "day": 4,
+      "date": "2023-05-02",
+      "ecu_spread_bp": 1772.5,
+      "abnormal_bp": -17.4,
+      "cac_from_day0_bp": -191.2
+    },
+    {
+      "day": 5,
+      "date": "2023-05-03",
+      "ecu_spread_bp": 1810.9,
+      "abnormal_bp": 35.7,
+      "cac_from_day0_bp": -155.5
+    },
+    {
+      "day": 6,
+      "date": "2023-05-04",
+      "ecu_spread_bp": 1818.8,
+      "abnormal_bp": 5.9,
+      "cac_from_day0_bp": -149.6
+    },
+    {
+      "day": 7,
+      "date": "2023-05-05",
+      "ecu_spread_bp": 1643.4,
+      "abnormal_bp": -184.7,
+      "cac_from_day0_bp": -334.3
+    },
+    {
+      "day": 8,
+      "date": "2023-05-08",
+      "ecu_spread_bp": 1645.7,
+      "abnormal_bp": -1.2,
+      "cac_from_day0_bp": -335.5
+    },
+    {
+      "day": 9,
+      "date": "2023-05-09",
+      "ecu_spread_bp": 1634.4,
+      "abnormal_bp": -14.9,
+      "cac_from_day0_bp": -350.5
+    },
+    {
+      "day": 10,
+      "date": "2023-05-10",
+      "ecu_spread_bp": 1705.0,
+      "abnormal_bp": 66.6,
+      "cac_from_day0_bp": -283.8
+    },
+    {
+      "day": 11,
+      "date": "2023-05-11",
+      "ecu_spread_bp": 1701.7,
+      "abnormal_bp": 1.6,
+      "cac_from_day0_bp": -282.3
+    },
+    {
+      "day": 12,
+      "date": "2023-05-12",
+      "ecu_spread_bp": 1705.0,
+      "abnormal_bp": -0.8,
+      "cac_from_day0_bp": -283.1
+    },
+    {
+      "day": 13,
+      "date": "2023-05-15",
+      "ecu_spread_bp": 1768.0,
+      "abnormal_bp": 27.1,
+      "cac_from_day0_bp": -256.0
+    },
+    {
+      "day": 14,
+      "date": "2023-05-16",
+      "ecu_spread_bp": 1784.4,
+      "abnormal_bp": 8.5,
+      "cac_from_day0_bp": -247.5
+    },
+    {
+      "day": 15,
+      "date": "2023-05-17",
+      "ecu_spread_bp": 1841.7,
+      "abnormal_bp": 44.0,
+      "cac_from_day0_bp": -203.4
+    },
+    {
+      "day": 16,
+      "date": "2023-05-18",
+      "ecu_spread_bp": 1871.6,
+      "abnormal_bp": 16.1,
+      "cac_from_day0_bp": -187.3
+    },
+    {
+      "day": 17,
+      "date": "2023-05-19",
+      "ecu_spread_bp": 1864.1,
+      "abnormal_bp": -21.7,
+      "cac_from_day0_bp": -209.0
+    },
+    {
+      "day": 18,
+      "date": "2023-05-22",
+      "ecu_spread_bp": 1841.9,
+      "abnormal_bp": -28.3,
+      "cac_from_day0_bp": -237.3
+    },
+    {
+      "day": 19,
+      "date": "2023-05-23",
+      "ecu_spread_bp": 1838.8,
+      "abnormal_bp": -15.9,
+      "cac_from_day0_bp": -253.2
+    },
+    {
+      "day": 20,
+      "date": "2023-05-24",
+      "ecu_spread_bp": 1864.1,
+      "abnormal_bp": 30.9,
+      "cac_from_day0_bp": -222.2
+    },
+    {
+      "day": 21,
+      "date": "2023-05-25",
+      "ecu_spread_bp": 1868.1,
+      "abnormal_bp": -12.1,
+      "cac_from_day0_bp": -234.3
+    },
+    {
+      "day": 22,
+      "date": "2023-05-26",
+      "ecu_spread_bp": 1885.0,
+      "abnormal_bp": 7.9,
+      "cac_from_day0_bp": -226.5
+    },
+    {
+      "day": 23,
+      "date": "2023-05-30",
+      "ecu_spread_bp": 1868.4,
+      "abnormal_bp": -0.1,
+      "cac_from_day0_bp": -226.5
+    },
+    {
+      "day": 24,
+      "date": "2023-05-31",
+      "ecu_spread_bp": 1919.0,
+      "abnormal_bp": 50.9,
+      "cac_from_day0_bp": -175.7
+    },
+    {
+      "day": 25,
+      "date": "2023-06-01",
+      "ecu_spread_bp": 1935.7,
+      "abnormal_bp": 11.4,
+      "cac_from_day0_bp": -164.3
+    },
+    {
+      "day": 26,
+      "date": "2023-06-02",
+      "ecu_spread_bp": 1928.6,
+      "abnormal_bp": 19.8,
+      "cac_from_day0_bp": -144.4
+    },
+    {
+      "day": 27,
+      "date": "2023-06-05",
+      "ecu_spread_bp": 1915.8,
+      "abnormal_bp": -26.1,
+      "cac_from_day0_bp": -170.5
+    },
+    {
+      "day": 28,
+      "date": "2023-06-06",
+      "ecu_spread_bp": 1885.2,
+      "abnormal_bp": -37.0,
+      "cac_from_day0_bp": -207.6
+    },
+    {
+      "day": 29,
+      "date": "2023-06-07",
+      "ecu_spread_bp": 1864.4,
+      "abnormal_bp": -20.2,
+      "cac_from_day0_bp": -227.8
+    },
+    {
+      "day": 30,
+      "date": "2023-06-08",
+      "ecu_spread_bp": 1892.3,
+      "abnormal_bp": 6.4,
+      "cac_from_day0_bp": -221.4
+    }
+  ]
+}

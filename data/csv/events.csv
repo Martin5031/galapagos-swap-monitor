@@ -1,0 +1,7 @@
+id,swap_id,type,description,date,source,verified
+tender-launch,ecuador-galapagos-2023,swap,"Day 0: Credit Suisse publicly launches the cash tender offer for Ecuador's 2030, 2035 and 2040 bonds; the Deputy Finance Minister says the same day that the state has no buyback contract",2023-04-26,"Primicias, 26 Apr 2023 (launch and denial); cited in Pre-analysis plan v1.0 (locked 2026-12-14), event dates table",False
+ministry-confirms,ecuador-galapagos-2023,swap,Day +2: Ministry of Finance confirms to investors that the offer is part of a Galápagos debt-for-nature conversion,2023-04-28,"Primicias, 28 Apr 2023; cited in Pre-analysis plan v1.0 (locked 2026-12-14), event dates table",False
+tender-expires,ecuador-galapagos-2023,swap,Day +6: tender expires; about US$1.6bn face value purchased,2023-05-04,"Reuters via Kitco [S04]; cited in Pre-analysis plan v1.0 (locked 2026-12-14), event dates table",False
+financial-close,ecuador-galapagos-2023,swap,Day +9: settlement and financial close,2023-05-09,"DFC press release, 9 May 2023 [S02]",False
+impeachment-hearings,,confounder,Impeachment hearings against President Lasso begin in the National Assembly,2023-05-16,"Wikipedia (secondary; to verify); cited in Pre-analysis plan v1.0 (locked 2026-12-14), event dates table",False
+muerte-cruzada,,confounder,"President Lasso dissolves the National Assembly (""muerte cruzada""), triggering snap elections",2023-05-17,"Wikipedia; Primicias; cited in Pre-analysis plan v1.0 (locked 2026-12-14), event dates table",False

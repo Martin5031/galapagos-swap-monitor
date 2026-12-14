@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Data · Galápagos Swap Monitor</title>
+  <meta name="description" content="Download the Galápagos Swap Monitor datasets as JSON or CSV, with a full data dictionary.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body data-page="data">
+<main id="main" class="wrap">
+  <section class="hero">
+    <h1>Data and downloads</h1>
+    <p class="lead">Every dataset behind this site is public, in both JSON (what the site reads) and CSV (for Excel, Stata or R). Each figure carries its source and an "as of" date.</p>
+  </section>
+
+  <h2>Datasets</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Dataset</th><th>What it holds</th><th>Download</th><th>Status</th></tr></thead>
+      <tbody>
+        <tr><td>galapagos_deal_terms</td><td>39 sourced terms of the Galápagos swap, each with an exact quote</td><td><a href="data/galapagos_deal_terms.json">JSON</a> · <a href="data/csv/galapagos_deal_terms.csv">CSV</a></td><td><span class="badge ok">Live (v0.2)</span></td></tr>
+        <tr><td>glf_funding</td><td>Galápagos Life Fund money received, approved and disbursed</td><td><a href="data/glf_funding.json">JSON</a> · <a href="data/csv/glf_funding.csv">CSV</a></td><td><span class="badge ok">Live</span></td></tr>
+        <tr><td>glf_expected_benchmark</td><td>Estimated funding expected under the deal (an estimate, not an official schedule)</td><td><a href="data/glf_expected_benchmark.json">JSON</a> · <a href="data/csv/glf_expected_benchmark.csv">CSV</a></td><td><span class="badge muted">Derived</span></td></tr>
+        <tr><td>tracker</td><td>The tracker's snapshot figures, with how each was built</td><td><a href="data/tracker.json">JSON</a> · <a href="data/csv/tracker.csv">CSV</a></td><td><span class="badge muted">Derived</span></td></tr>
+        <tr><td>sources</td><td>Every document cited, with link and access date</td><td><a href="data/sources.json">JSON</a> · <a href="data/csv/sources.csv">CSV</a></td><td><span class="badge ok">Live</span></td></tr>
+        <tr><td>spreads</td><td>Daily EMBIG spreads, Ecuador, peers and composites, 2021–2024</td><td><a href="data/spreads.json">JSON</a> · <a href="data/csv/spreads.csv">CSV</a></td><td><span class="badge ok">Live</span></td></tr>
+        <tr><td>controls</td><td>Daily Brent oil, 10-year Treasury yield and VIX</td><td><a href="data/controls.json">JSON</a> · <a href="data/csv/controls.csv">CSV</a></td><td><span class="badge ok">Live</span></td></tr>
+        <tr><td>event study results</td><td>Estimates, intervals, robustness checks and the daily path</td><td><a href="data/results/event_study.json">summary</a> · <a href="data/results/event_path.json">path</a> · <a href="data/results/mde.json">power</a> · <a href="data/results/h3_monthly.json">monthly peers</a></td><td><span class="badge ok">Live</span></td></tr>
+        <tr><td>swaps</td><td>Key terms for all five swaps (only Ecuador sourced so far)</td><td><a href="data/swaps.json">JSON</a> · <a href="data/csv/swaps.csv">CSV</a></td><td><span class="badge warn">Partial</span></td></tr>
+        <tr><td>events</td><td>Event dates and confounding events</td><td><a href="data/events.json">JSON</a> · <a href="data/csv/events.csv">CSV</a></td><td><span class="badge ok">Live</span></td></tr>
+        <tr><td>changelog</td><td>Dated record of site, data and method changes</td><td><a href="data/changelog.json">JSON</a></td><td><span class="badge ok">Live</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Sources cited</h2>
+  <div id="sources-list"></div>
+
+  <h2>Data dictionary</h2>
+  <div id="dictionary"></div>
+
+  <h2>Reuse</h2>
+  <p class="prose">You may reuse these datasets with attribution to the Galápagos Swap Monitor. Underlying figures remain subject to the terms of their original sources, which are cited field by field.</p>
+</main>
+</body>
+</html>

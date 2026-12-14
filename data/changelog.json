@@ -1,0 +1,58 @@
+{
+  "entries": [
+    {
+      "date": "2026-12-14",
+      "type": "site",
+      "title": "Site skeleton published",
+      "detail": "Created the nine-page structure, shared styles and chart helper, and empty, documented datasets. All figures are placeholders until sourced."
+    },
+    {
+      "date": "2026-12-14",
+      "type": "method",
+      "title": "Draft pre-registration posted",
+      "detail": "Research questions, hypotheses and proposed event-study design posted as a DRAFT for review. Not yet locked; no spread data has been collected or examined."
+    },
+    {
+      "date": "2026-12-14",
+      "type": "site",
+      "title": "Tracker scores progress on disbursed funds",
+      "detail": "Added a stats row to the Tracker showing committed, disbursed, and progress (cumulative disbursed divided by cumulative committed), per the author's decision. Added contact email to the About page."
+    },
+    {
+      "date": "2026-12-14",
+      "type": "method",
+      "title": "Pre-registration locked (v1.0)",
+      "detail": "Hypotheses, event dates, windows, model and inference locked before any spread data was downloaded."
+    },
+    {
+      "date": "2026-12-14",
+      "type": "method",
+      "title": "Synthetic control dropped (plan v1.1)",
+      "detail": "No free daily spread data exists for most planned peer countries (Panama, Bolivia, Angola, Nigeria, Egypt, Pakistan). Replaced with a descriptive chart of Ecuador versus Colombia and the EM and Latin America composites. Decided before estimation."
+    },
+    {
+      "date": "2026-12-14",
+      "type": "data",
+      "title": "Galápagos deal terms and Life Fund flows published (dataset v0.2)",
+      "detail": "39 sourced deal terms, 18 Life Fund records and 12 sources. Conflicts between sources are flagged rather than resolved."
+    },
+    {
+      "date": "2026-12-14",
+      "type": "data",
+      "title": "Spread and control data published",
+      "detail": "Daily EMBIG spreads from the Banco Central de Reserva del Perú and FRED controls, 2021 to 2024, downloaded 2026-12-14."
+    },
+    {
+      "date": "2026-12-14",
+      "type": "data",
+      "title": "Event study results published",
+      "detail": "H1 (primary): -155.8 bp, placebo p = 0.07, weak evidence. H2 (secondary): -350.5 bp, placebo p = 0.02, which may partly reflect the tender bid. Full robustness checks on the Analysis page."
+    },
+    {
+      "date": "2026-12-14",
+      "type": "site",
+      "title": "Tracker benchmark added",
+      "detail": "The tracker compares disbursements with an estimated benchmark (US$12.05m a year from September 2023), clearly labelled as an estimate because no official schedule is published."
+    }
+  ]
+}

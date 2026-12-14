@@ -1,0 +1,26 @@
+{
+  "computed": "2026-12-14T06:53:26+00:00",
+  "note": "Computed from estimation-window and placebo-period data only (all before 12 Apr 2023).",
+  "residual_sd_bp": 48.27,
+  "n_estimation_days": 120,
+  "by_window": {
+    "H1_0_to_2": {
+      "length": 3,
+      "mde_placebo_5pct_bp": 167.2,
+      "mde_parametric_5pct_bp": 163.9,
+      "mde_parametric_80pct_power_bp": 234.1
+    },
+    "H2_0_to_9": {
+      "length": 10,
+      "mde_placebo_5pct_bp": 260.2,
+      "mde_parametric_5pct_bp": 299.2,
+      "mde_parametric_80pct_power_bp": 427.4
+    },
+    "pretrend_-10_to_-1": {
+      "length": 10,
+      "mde_placebo_5pct_bp": 260.2,
+      "mde_parametric_5pct_bp": 299.2,
+      "mde_parametric_80pct_power_bp": 427.4
+    }
+  }
+}

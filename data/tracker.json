@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "as_of": "2026-12-14",
+    "expected_method": "ESTIMATE, not an official schedule: US$12.05m per year (T18) accrued evenly from 1 Sep 2023 (T22). No official disbursement schedule is published.",
+    "progress_rule": "Progress is scored on money disbursed (decision by the author, 2026-12-14)."
+  },
+  "snapshots": [
+    {
+      "as_of": "2024-05-31",
+      "expected_usd": 9006571,
+      "committed_usd": null,
+      "committed_note": "No commitment figure reported; no calls for proposals had been issued (F05).",
+      "disbursed_usd": 0,
+      "disbursed_note": "Zero inferred from 'no calls for proposals issued' (F05, status: inferred).",
+      "received_usd": 4400000,
+      "sources": "S06 (GLF Impact Report 2023-24)"
+    },
+    {
+      "as_of": "2025-05-31",
+      "expected_usd": 21048323,
+      "committed_usd": 6784000,
+      "committed_note": "Author's sum: government project Year 1 approved (F11) + small grants approved (F13).",
+      "disbursed_usd": 2400000,
+      "disbursed_note": "Paid to the government surveillance project (F12). Small grants not yet paid.",
+      "received_usd": 13546279.17,
+      "sources": "S07 (GLF Annual Impact and Project Report 2024-25)"
+    },
+    {
+      "as_of": "2026-05-22",
+      "expected_usd": 32793155,
+      "committed_usd": 14000000,
+      "committed_note": "'More than USD 14 million committed' since inception (F17); a floor.",
+      "disbursed_usd": null,
+      "disbursed_note": "No cumulative disbursement figure published since May 2025.",
+      "received_usd": null,
+      "sources": "S09 (GLF third-anniversary post)"
+    }
+  ]
+}

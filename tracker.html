@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tracker · Galápagos Swap Monitor</title>
+  <meta name="description" content="Tracking Galápagos conservation funding: commitments versus disbursements.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/vendor/chart.umd.min.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body data-page="tracker">
+<main id="main" class="wrap">
+  <section class="hero">
+    <div class="badges"><span class="badge muted">Research question 2</span></div>
+    <h1>Disbursement tracker</h1>
+    <p class="lead">A swap only helps conservation if the money promised actually reaches conservation work. This page compares what the Galápagos deal implies should be flowing, what the Galápagos Life Fund has approved, and what it has actually paid out.</p>
+  </section>
+
+  <div class="stats" id="tracker-stats" aria-live="polite"></div>
+  <div id="tracker-content"></div>
+
+  <h2>What was committed</h2>
+  <p class="prose">The deal's headline conservation terms, as stated in deal documents. Where sources give different figures, the badge says so and the notes on the <a href="deal.html?id=ecuador-galapagos-2023">deal profile</a> explain.</p>
+  <div id="tracker-terms"></div>
+
+  <h2>Every Life Fund record</h2>
+  <p class="prose">The figures above come from these records, each taken from a Life Fund report or post. "Committed" rows can overlap, so they should not simply be added together.</p>
+  <div id="glf-records"></div>
+
+  <h2>How to read this tracker</h2>
+  <div class="prose">
+    <p><strong>Estimated promised</strong> is our own estimate: the deal's stated new conservation funding of about US$12.05 million a year (DFC press release), spread evenly from September 2023, when annual funding was due to begin. No official year-by-year schedule has been published, so this line is a yardstick, not a legal obligation. Payments may be lumpier in practice.</p>
+    <p><strong>Approved</strong> is money the Life Fund's board has committed to specific projects. <strong>Disbursed</strong> is money actually paid out.</p>
+    <p>A gap between the estimate and disbursements is not by itself evidence of a shortfall. New funds take time to issue calls for proposals and sign grants, and the Life Fund also builds an endowment that is not meant to be spent now.</p>
+    <p><strong>Progress</strong> is scored on money disbursed, not money committed: cumulative disbursed divided by the estimated amount promised to the same date. Because the denominator is an estimate, treat the percentage as a rough indicator.</p>
+    <p>Reporting periods follow the fund's own reports. Where a report is late or missing, the period is left blank rather than estimated.</p>
+  </div>
+</main>
+</body>
+</html>

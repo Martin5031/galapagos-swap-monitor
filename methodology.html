@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Methodology · Galápagos Swap Monitor</title>
+  <meta name="description" content="Pre-registered hypotheses, event-study design, sourcing rules and limitations for the Galápagos Swap Monitor.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body data-page="methodology">
+<main id="main" class="wrap">
+  <section class="hero">
+    <div class="badges"><span class="badge ok">Pre-registration locked 2026-12-14</span></div>
+    <h1>Methodology</h1>
+    <p class="lead">Methods are written down before results are examined, so the analysis cannot be quietly adjusted to find a preferred answer. Any later change is dated and explained in the <a href="changelog.html">changelog</a>.</p>
+    <p class="toc">On this page:
+      <a href="#prereg">Pre-registration</a>
+      <a href="#event-study">Event study</a>
+      <a href="#synth">Synthetic control</a>
+      <a href="#tracker">Disbursement tracker</a>
+      <a href="#sourcing">Sourcing rules</a>
+      <a href="#limits">Limitations</a>
+    </p>
+  </section>
+
+  <section id="prereg">
+    <h2>Pre-registration</h2>
+    <p class="prose">Status: <strong>locked (v1.0) on 2026-12-14, before any spread data was downloaded</strong>. One change was made afterwards (v1.1, same day, before estimation): the synthetic control was dropped because free daily spread data does not exist for most planned peer countries. The change is logged in the <a href="changelog.html">changelog</a>. This page summarizes the full pre-analysis plan.</p>
+<div class="prereg">RESEARCH QUESTION 1  Did the swap change Ecuador's sovereign borrowing costs?
+
+  H1 (primary)
+    Ecuador's spread fell by more than predicted around the public launch
+    of the bond tender offer.
+    Test: cumulative abnormal spread change, trading days 0 to +2.
+
+  H2 (secondary)
+    Any fall persisted through settlement.
+    Test: cumulative abnormal spread change, trading days 0 to +9.
+
+  H3 (descriptive, changed in v1.1)
+    Chart Ecuador's monthly spread against Colombia and the EM and Latin
+    America composites, 2021 to 2024. No causal claim.
+    (v1.0 planned a synthetic control; dropped for lack of free peer data.)
+
+  All tests two-sided. Null hypothesis for each: no effect.
+
+RESEARCH QUESTION 2  Is conservation funding disbursed on schedule?
+  Descriptive tracking. Progress is scored on money actually disbursed,
+  compared with an estimated benchmark (no official schedule exists).
+
+RESEARCH QUESTION 3  Which deal features are linked to better outcomes?
+  Exploratory only. With five deals, no formal hypothesis test is planned.</div>
+  </section>
+
+  <section id="event-study">
+    <h2>Event study design (primary method)</h2>
+    <p class="prose">The question: in the days after the deal became public, did Ecuador's spread move by more than global markets alone would predict?</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Element</th><th>Locked choice</th><th>Why</th></tr></thead>
+        <tbody>
+          <tr><td>Outcome</td><td>Ecuador's daily J.P. Morgan EMBIG spread ("riesgo país"), in basis points, from the Banco Central de Reserva del Perú</td><td>The measure markets, officials and the press all quote; it covers every Ecuador dollar bond, not only those bought back.</td></tr>
+          <tr><td>Day 0</td><td>26 April 2023, public launch of the tender offer for Ecuador's 2030, 2035 and 2040 bonds. Robustness: 28 April, when the Ministry of Finance confirmed the Galápagos link.</td><td>The first day the market could trade on the deal.</td></tr>
+          <tr><td>Model</td><td>Δspread<sub>ECU</sub> = α + β<sub>1</sub>·Δspread<sub>EM index</sub> + β<sub>2</sub>·Δoil + β<sub>3</sub>·ΔUS 10-year yield + ε</td><td>Separates Ecuador-specific moves from emerging-market, oil and U.S.-rate moves.</td></tr>
+          <tr><td>Estimation window</td><td>Trading days −130 to −11</td><td>Long enough for a stable estimate; the 10-day gap keeps possible leaks out of the "normal" period.</td></tr>
+          <tr><td>Event windows</td><td>Pre-trend −10 to −1 (leak test); H1: 0 to +2; H2: 0 to +9</td><td>H2 stops before a major domestic political shock in mid-May 2023.</td></tr>
+          <tr><td>Uncertainty</td><td>Parametric 95% CI, plus placebo windows from a period with no swap news (primary for inference)</td><td>With one event, placebo windows let the data's own volatility set the bar for "unusual".</td></tr>
+          <tr><td>Power check</td><td>Publish the minimum detectable effect before examining the event window</td><td>If the design cannot detect a realistic effect, that is the honest headline.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="synth">
+    <h2>Peer comparison (descriptive)</h2>
+    <div class="prose">
+      <p>The locked plan (v1.0) included an exploratory synthetic control: a weighted blend of peer countries whose spreads tracked Ecuador's before the swap. On collecting data, free daily spreads were available only for a handful of Latin American countries, most of which were not in the planned peer pool. Rather than change the donor pool after the fact, the synthetic control was dropped (v1.1) and replaced with a descriptive chart that makes no causal claim.</p>
+    </div>
+  </section>
+
+  <section id="tracker">
+    <h2>Disbursement tracker</h2>
+    <p class="prose">Approved and disbursed amounts come from the Galápagos Life Fund's own reports and posts, each with its page. Because no official year-by-year schedule has been published, the "expected" line is an estimate: about US$12.05 million a year (DFC press release) spread evenly from September 2023. It is labelled as an estimate everywhere it appears, and a gap against it is not treated as a shortfall.</p>
+  </section>
+
+  <section id="sourcing">
+    <h2>Sourcing rules</h2>
+    <ul class="prose">
+      <li>No number, date or deal term is published without a source (document name and page, or URL) and an "as of" date.</li>
+      <li>Primary sources come first: deal documents, bond prospectuses, Galápagos Life Fund reports, Ecuador's Ministry of Economy and Finance, Banco Central del Ecuador, the IMF and the World Bank. News reports are used only to date events.</li>
+      <li>A figure is marked <span class="badge ok">Verified</span> only after a second check against its source. Until then it is shown as <span class="badge warn">Unverified</span>.</li>
+      <li>Unknown values are left blank. Nothing is estimated to fill a gap.</li>
+      <li>Spread data: Banco Central de Reserva del Perú's free daily EMBIG series (based on J.P. Morgan). Controls: FRED (Brent oil, 10-year Treasury yield, VIX). J.P. Morgan changed its EMBI method in September 2026; one method vintage is used for every series.</li>
+    </ul>
+  </section>
+
+  <section id="limits">
+    <h2>Limitations</h2>
+    <ul class="prose">
+      <li><strong>One event, one country.</strong> The main test rests on a single deal, so statistical power is low and confidence intervals will be wide.</li>
+      <li><strong>Anticipation.</strong> If markets expected the swap well before any public report, the event study will understate its effect.</li>
+      <li><strong>Overlapping news.</strong> Political and economic events in Ecuador during 2023 may coincide with the event window.</li>
+      <li><strong>Small comparison set.</strong> Five deals cannot support causal claims about deal design.</li>
+    </ul>
+  </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "dataset": "events",
+    "status": "live",
+    "as_of": "2026-12-14",
+    "description": "Event dates used in the spread event study, and nearby confounding events. Taken from the locked pre-analysis plan; secondary sources are flagged.",
+    "warning": "Dates from news sources are marked unverified until checked against the original article or official document."
+  },
+  "events": [
+    {
+      "id": "tender-launch",
+      "swap_id": "ecuador-galapagos-2023",
+      "type": "swap",
+      "description": "Day 0: Credit Suisse publicly launches the cash tender offer for Ecuador's 2030, 2035 and 2040 bonds; the Deputy Finance Minister says the same day that the state has no buyback contract",
+      "date": "2023-04-26",
+      "source": "Primicias, 26 Apr 2023 (launch and denial); cited in Pre-analysis plan v1.0 (locked 2026-12-14), event dates table",
+      "verified": false
+    },
+    {
+      "id": "ministry-confirms",
+      "swap_id": "ecuador-galapagos-2023",
+      "type": "swap",
+      "description": "Day +2: Ministry of Finance confirms to investors that the offer is part of a Galápagos debt-for-nature conversion",
+      "date": "2023-04-28",
+      "source": "Primicias, 28 Apr 2023; cited in Pre-analysis plan v1.0 (locked 2026-12-14), event dates table",
+      "verified": false
+    },
+    {
+      "id": "tender-expires",
+      "swap_id": "ecuador-galapagos-2023",
+      "type": "swap",
+      "description": "Day +6: tender expires; about US$1.6bn face value purchased",
+      "date": "2023-05-04",
+      "source": "Reuters via Kitco [S04]; cited in Pre-analysis plan v1.0 (locked 2026-12-14), event dates table",
+      "verified": false
+    },
+    {
+      "id": "financial-close",
+      "swap_id": "ecuador-galapagos-2023",
+      "type": "swap",
+      "description": "Day +9: settlement and financial close",
+      "date": "2023-05-09",
+      "source": "DFC press release, 9 May 2023 [S02]",
+      "verified": false
+    },
+    {
+      "id": "impeachment-hearings",
+      "swap_id": null,
+      "type": "confounder",
+      "description": "Impeachment hearings against President Lasso begin in the National Assembly",
+      "date": "2023-05-16",
+      "source": "Wikipedia (secondary; to verify); cited in Pre-analysis plan v1.0 (locked 2026-12-14), event dates table",
+      "verified": false
+    },
+    {
+      "id": "muerte-cruzada",
+      "swap_id": null,
+      "type": "confounder",
+      "description": "President Lasso dissolves the National Assembly (\"muerte cruzada\"), triggering snap elections",
+      "date": "2023-05-17",
+      "source": "Wikipedia; Primicias; cited in Pre-analysis plan v1.0 (locked 2026-12-14), event dates table",
+      "verified": false
+    }
+  ]
+}

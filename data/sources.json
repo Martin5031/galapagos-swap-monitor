@@ -1,0 +1,127 @@
+{
+  "dataset": "sources",
+  "version": "0.1",
+  "built": "2026-12-14",
+  "records": [
+    {
+      "source_id": "S01",
+      "title": "Debt for Nature (press statement, 2 pp.)",
+      "publisher": "Ecuador Ministry of Economy and Finance, Investor Relations",
+      "source_type": "government",
+      "published": "2023-05-16",
+      "url": "https://ire.finanzas.gob.ec/content/2023/05/16.05.2023_Debt_for_Nature.pdf",
+      "tier": "primary",
+      "accessed": "2026-12-14"
+    },
+    {
+      "source_id": "S02",
+      "title": "Financial Close Reached in Largest Debt Conversion for Marine Conservation to Protect the Galápagos",
+      "publisher": "U.S. International Development Finance Corporation (DFC)",
+      "source_type": "deal party press release",
+      "published": "2023-05-09",
+      "url": "https://www.dfc.gov/media/press-releases/financial-close-reached-largest-debt-conversion-marine-conservation-protect",
+      "tier": "primary",
+      "accessed": "2026-12-14"
+    },
+    {
+      "source_id": "S03",
+      "title": "Ecuador completes world's largest debt-for-nature conversion with IDB and DFC support",
+      "publisher": "Inter-American Development Bank",
+      "source_type": "deal party press release",
+      "published": "2023-05 (exact day not checked)",
+      "url": "https://www.iadb.org/en/news/ecuador-completes-worlds-largest-debt-nature-conversion-idb-and-dfc-support",
+      "tier": "primary",
+      "accessed": "2026-12-14"
+    },
+    {
+      "source_id": "S04",
+      "title": "UPDATE 2-Ecuador seals record debt-for-nature swap with Galapagos bond (Reuters, syndicated)",
+      "publisher": "Reuters via Kitco",
+      "source_type": "news",
+      "published": "2023-05-09",
+      "url": "https://www.kitco.com/news/off-the-wire/2023-05-09/update-2-ecuador-seals-record-debt-nature-swap-galapagos-bond",
+      "tier": "secondary",
+      "accessed": "2026-12-14"
+    },
+    {
+      "source_id": "S05",
+      "title": "To Protect Galápagos, Ecuador Turns to Innovative Funding (brief)",
+      "publisher": "Pew Bertarelli Ocean Legacy (deal cooperating partner)",
+      "source_type": "deal party brief",
+      "published": "2023-09",
+      "url": "https://www.pew.org/-/media/assets/2023/09/to_protect_galapagos_ecuador_turns_to_innovative_funding.pdf",
+      "tier": "primary",
+      "accessed": "2026-12-14"
+    },
+    {
+      "source_id": "S06",
+      "title": "Impact Report (reporting period May 2023 to May 2024)",
+      "publisher": "Galápagos Life Fund",
+      "source_type": "fund report",
+      "published": "2024-08",
+      "url": "https://galapagoslifefund.org.ec/wp-content/uploads/2024/08/annual_IMP-6-light.pdf",
+      "tier": "primary",
+      "accessed": "2026-12-14"
+    },
+    {
+      "source_id": "S07",
+      "title": "Annual Impact and Project Report (reporting period 1 Jun 2024 to 31 May 2025)",
+      "publisher": "Galápagos Life Fund",
+      "source_type": "fund report",
+      "published": "2025-12",
+      "url": "https://galapagoslifefund.org.ec/wp-content/uploads/2025/12/impact-report-dec-2025-english.pdf",
+      "tier": "primary",
+      "accessed": "2026-12-14"
+    },
+    {
+      "source_id": "S08",
+      "title": "GLF awards $3M for education and sustainable fishing in Galápagos",
+      "publisher": "Galápagos Life Fund",
+      "source_type": "fund news post",
+      "published": "2025-09-12",
+      "url": "https://galapagoslifefund.org.ec/galapagos-life-fund-awarded-3-million-in-medium-and-large-grants-for-environmental-education-and-sustainable-fishing-projects/",
+      "tier": "primary",
+      "accessed": "2026-12-14"
+    },
+    {
+      "source_id": "S09",
+      "title": "Galápagos Life Fund Marks Its Third Anniversary with More Than USD 14 Million Committed",
+      "publisher": "Galápagos Life Fund",
+      "source_type": "fund news post",
+      "published": "2026-05-22",
+      "url": "https://galapagoslifefund.org.ec/galapagos-life-fund-marks-its-third-anniversary-with-more-than-usd-14-million-committed-to-marine-conservation-and-community-initiatives/",
+      "tier": "primary",
+      "accessed": "2026-12-14"
+    },
+    {
+      "source_id": "S10",
+      "title": "Innovative Financing Tool Helps Protect Galápagos Islands (brief, Feb 2025)",
+      "publisher": "Pew Bertarelli Ocean Legacy (deal cooperating partner)",
+      "source_type": "deal party brief",
+      "published": "2025-02",
+      "url": "https://www.pew-bertarelli-ocean-legacy.org/-/media/assets/extranets/pbol/galapagos_brief_v7.pdf",
+      "tier": "primary",
+      "accessed": "2026-12-14"
+    },
+    {
+      "source_id": "S11",
+      "title": "GPS Blue Financing 5.645% 9nov2041 USD (bond data page)",
+      "publisher": "Cbonds",
+      "source_type": "market data",
+      "published": "accessed 2026-12-14",
+      "url": "https://cbonds.com/bonds/1462488/",
+      "tier": "secondary",
+      "accessed": "2026-12-14"
+    },
+    {
+      "source_id": "S12",
+      "title": "Galapagos deal: an ignominious legacy",
+      "publisher": "Latindadd (civil-society debt network; critical of the deal)",
+      "source_type": "advocacy analysis",
+      "published": "2023-05-25",
+      "url": "https://latindadd.org/arquitectura-financiera/galapagos-deal-an-ignominious-legacy/",
+      "tier": "secondary",
+      "accessed": "2026-12-14"
+    }
+  ]
+}
